@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bengali. Written for this app, not produced by a certified translator: must be
+  reviewed by a native speaker (ideally a coach who works with young athletes)
+  before release. Format arguments must match values/strings.xml exactly.
+-->
+<resources>
+    <string name="app_name">SAI ক্রীড়া প্রতিভা মূল্যায়ন</string>
+
+    <string name="action_back">পিছনে</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_done">হয়ে গেছে</string>
+    <string name="action_next">পরবর্তী</string>
+    <string name="action_ok">ঠিক আছে</string>
+    <string name="action_pause">থামান</string>
+    <string name="action_play">চালান</string>
+    <string name="action_retry">আবার পাঠান</string>
+    <string name="action_save">সংরক্ষণ করুন</string>
+    <string name="action_try_again">আবার চেষ্টা করুন</string>
+    <string name="loading">লোড হচ্ছে…</string>
+
+    <string name="error_load">এটি লোড করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="error_network">ইন্টারনেট সংযোগ নেই। নেটওয়ার্ক দেখে আবার চেষ্টা করুন।</string>
+    <string name="error_rate_limited">অনেকবার চেষ্টা হয়েছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="error_server">SAI-এর সার্ভারে সমস্যা হচ্ছে। পরে আবার চেষ্টা করুন।</string>
+    <string name="error_session_expired">আপনার সেশন শেষ হয়ে গেছে। আবার সাইন ইন করুন।</string>
+
+    <string name="test_sit_ups">সিট-আপ</string>
+    <string name="test_vertical_jump">উলম্ব লাফ</string>
+    <string name="test_unknown">পরীক্ষা</string>
+    <string name="unit_reps">বার</string>
+    <string name="unit_cm">সেমি</string>
+    <string name="unit_seconds">সেকেন্ড</string>
+    <string name="unit_blank"></string>
+
+    <string name="gender_male">পুরুষ</string>
+    <string name="gender_female">মহিলা</string>
+    <string name="gender_other">অন্যান্য</string>
+    <string name="gender_all">সবাই</string>
+
+    <string name="nav_badges">ব্যাজ</string>
+    <string name="nav_leaderboard">লিডারবোর্ড</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <string name="onboarding_step">ধাপ %1$d / %2$d</string>
+    <string name="onboarding_1_title">SAI-কে দেখান আপনি কী পারেন</string>
+    <string name="onboarding_1_body">আপনি যেখানেই থাকুন, ফোনে সরকারি ফিটনেস পরীক্ষা রেকর্ড করুন। কোনো কেন্দ্রে যাওয়ার দরকার নেই।</string>
+    <string name="onboarding_2_title">ফোনের স্কোর কেবল শুরু</string>
+    <string name="onboarding_2_body">আপনার ফোন সঙ্গে সঙ্গে একটি স্কোর দেখায়। তারপর SAI আপনার ভিডিও যাচাই করে, এবং একজন SAI আধিকারিক ফলাফল অনুমোদন করেন। শুধুমাত্র অনুমোদিত ফলাফলই সরকারি।</string>
+    <string name="onboarding_3_title">আপনার ভিডিও ব্যক্তিগত থাকে</string>
+    <string name="onboarding_3_body">আপনার পরীক্ষার ভিডিও শুধুমাত্র SAI আধিকারিকরা দেখতে পারেন। অন্য খেলোয়াড়রা কখনো দেখতে পান না, এবং আপনি চাইলে তবেই লিডারবোর্ডে আপনার নাম দেখা যায়।</string>
+    <string name="onboarding_start">শুরু করুন</string>
+
+    <string name="home_sync">SAI-তে পাঠানো</string>
+    <string name="home_sync_waiting">পাঠানো বাকি: %1$d</string>
+    <string name="home_provisional_note">ফোনে দেখানো স্কোর অস্থায়ী। সরকারি ফলাফল SAI নিশ্চিত করে।</string>
+
+    <string name="login_body">আপনিই কিনা নিশ্চিত করতে আমরা আপনার ফোনে একটি কোড পাঠাব।</string>
+    <string name="login_phone_label">মোবাইল নম্বর</string>
+    <string name="login_code_label">%1$d সংখ্যার কোড</string>
+    <string name="login_dev_code">টেস্ট সার্ভার: আপনার কোড %1$s</string>
+    <string name="login_send_code">কোড পাঠান</string>
+    <string name="login_verify">যাচাই করুন</string>
+    <string name="login_resend">কোড আবার পাঠান</string>
+    <string name="login_resend_in">আবার পাঠান (অপেক্ষা: %1$d)</string>
+    <string name="login_change_number">নম্বর বদলান</string>
+    <string name="login_error_phone">১০ সংখ্যার মোবাইল নম্বর লিখুন</string>
+    <string name="login_error_send">কোড পাঠানো যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="login_error_code_length">পুরো কোডটি লিখুন</string>
+    <string name="login_error_code_wrong">কোডটি ভুল বা মেয়াদ শেষ হয়ে গেছে</string>
+
+    <string name="register_name">পুরো নাম</string>
+    <string name="register_dob_choose">জন্মতারিখ বেছে নিন</string>
+    <string name="register_dob_value">জন্মতারিখ: %1$s</string>
+    <string name="register_gender">লিঙ্গ</string>
+    <string name="register_region_choose">আপনার রাজ্য বা কেন্দ্রশাসিত অঞ্চল বেছে নিন</string>
+    <string name="register_height">উচ্চতা (সেমি)</string>
+    <string name="register_weight">ওজন (কেজি, ঐচ্ছিক)</string>
+    <string name="register_cohort_note">আপনার জন্মতারিখ ও লিঙ্গ ঠিক করে আপনাকে কোন বয়সের দলের সঙ্গে তুলনা করা হবে। এগুলি পরে অ্যাপে বদলানো যাবে না।</string>
+    <string name="register_submit">প্রোফাইল তৈরি করুন</string>
+    <string name="register_error_name">আপনার নাম লিখুন</string>
+    <string name="register_error_dob">জন্মতারিখ বেছে নিন</string>
+    <string name="register_error_dob_future">জন্মতারিখ ভবিষ্যতের হতে পারে না</string>
+    <string name="register_error_age">%1$d থেকে %2$d বছর বয়সী খেলোয়াড়রা নিবন্ধন করতে পারেন</string>
+    <string name="register_error_gender">লিঙ্গ বেছে নিন</string>
+    <string name="register_error_region">আপনার রাজ্য বা কেন্দ্রশাসিত অঞ্চল বেছে নিন</string>
+    <string name="register_error_height">সেমিতে আপনার উচ্চতা লিখুন</string>
+    <string name="register_error_height_range">উচ্চতা %1$d থেকে %2$d সেমির মধ্যে হতে হবে</string>
+    <string name="register_error_weight">ওজন একটি সংখ্যা হতে হবে</string>
+    <string name="register_error_weight_range">ওজন %1$d থেকে %2$d কেজির মধ্যে হতে হবে</string>
+    <string name="register_error_exists">এই ফোন নম্বরে আগে থেকেই প্রোফাইল আছে</string>
+    <string name="register_error_generic">প্রোফাইল তৈরি করা যায়নি। আপনার তথ্য যাচাই করুন।</string>
+
+    <string name="photo_title">আপনার ছবি যোগ করুন</string>
+    <string name="photo_body">পরীক্ষার ভিডিওতে যে আপনিই আছেন তা নিশ্চিত করতে SAI এই ছবি ব্যবহার করে। ভালো আলোয় ক্যামেরার দিকে তাকান, টুপি বা সানগ্লাস ছাড়া।</string>
+    <string name="photo_privacy">আপনার ছবি ব্যক্তিগতভাবে রাখা হয় এবং শুধু আপনার ফলাফল যাচাইকারী SAI আধিকারিকরা দেখেন।</string>
+    <string name="photo_take">ছবি তুলুন</string>
+    <string name="photo_skip">এখন নয়</string>
+    <string name="photo_error_none">কোনো ছবি তোলা হয়নি। আবার চেষ্টা করুন, বা এখন বাদ দিন।</string>
+    <string name="photo_error_unreadable">ছবিটি পড়া যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="photo_error_upload">ছবি আপলোড করা যায়নি। আবার চেষ্টা করুন।</string>
+
+    <string name="instructions_setup">ফোন ঠিক করে রাখুন</string>
+    <string name="instructions_movement">পরীক্ষাটি কীভাবে করবেন</string>
+    <string name="instructions_start">আমি প্রস্তুত — শুরু করুন</string>
+    <string name="diagram_setup">চিত্র: স্থির স্ট্যান্ডে ফোন, খেলোয়াড় থেকে দুই-তিন মিটার দূরে, খেলোয়াড় পাশ ফিরে আছে</string>
+    <string name="setup_step_distance">ফোনটি ২ থেকে ৩ মিটার দূরে, মোটামুটি কোমরের উচ্চতায় রাখুন।</string>
+    <string name="setup_step_steady">ফোন একদম স্থির রাখুন। কিছুর গায়ে হেলান দিয়ে রাখুন বা কাউকে স্থিরভাবে ধরতে বলুন।</string>
+    <string name="setup_step_side_on">ফোনের দিকে পাশ ফিরে দাঁড়ান বা শুয়ে পড়ুন, যাতে মাথা থেকে পা পর্যন্ত পুরো শরীর দেখা যায়।</string>
+    <string name="setup_step_light">আলো আছে এমন জায়গা বেছে নিন। পিছনে জানালা বা রোদ রাখবেন না।</string>
+    <string name="diagram_situp_down">শুরু: চিত হয়ে শুয়ে, হাঁটু ভাঁজ করে</string>
+    <string name="diagram_situp_up">উপরে: পুরোপুরি উঠে বসুন</string>
+    <string name="situp_step_lie">চিত হয়ে শুয়ে হাঁটু ভাঁজ করুন, পায়ের পাতা মাটিতে সমান রাখুন।</string>
+    <string name="situp_step_up">বুক হাঁটুর কাছে না আসা পর্যন্ত পুরোপুরি উঠে বসুন।</string>
+    <string name="situp_step_down">পরেরটির আগে পুরোপুরি শুয়ে পড়ুন।</string>
+    <string name="situp_step_repeat">সময় শেষ না হওয়া পর্যন্ত যতগুলো পারেন করুন।</string>
+    <string name="situp_counts">পুরোপুরি উঠে বসলে এবং পুরোপুরি শুয়ে পড়লে তবেই সিট-আপ গোনা হয়। আধা সিট-আপ গোনা হয় না।</string>
+    <string name="diagram_jump_stand">শুরু: স্থির হয়ে দাঁড়ান</string>
+    <string name="diagram_jump_peak">সোজা উপরে লাফ দিন</string>
+    <string name="jump_step_still">৩-২-১ গোনার সময় একদম স্থির দাঁড়িয়ে থাকুন। এতে অ্যাপ আপনার উচ্চতা মাপতে পারে।</string>
+    <string name="jump_step_jump">যত উঁচুতে পারেন সোজা উপরে লাফ দিন।</string>
+    <string name="jump_step_land">যেখান থেকে লাফ দিয়েছেন সেখানেই নামুন।</string>
+    <string name="jump_step_repeat">একাধিকবার লাফ দিতে পারেন। আপনার সেরা লাফটি গোনা হবে।</string>
+    <string name="jump_counts">পরীক্ষার সময় ফোনের দিকে বা দূরে সরবেন না — মাপ ভুল হবে এবং চেষ্টাটি গোনা হবে না।</string>
+
+    <string name="capture_hint_situps">ক্যামেরার দিকে পাশ ফিরে শুয়ে পড়ুন, পুরো শরীর যেন দেখা যায়। প্রতিবার পুরোপুরি উঠে বসুন।</string>
+    <string name="capture_hint_jump">পাশ ফিরে দাঁড়ান, পুরো শরীর যেন দেখা যায়। গোনা শেষ হওয়া পর্যন্ত স্থির থাকুন, তারপর লাফ দিন।</string>
+    <string name="capture_recording">● রেকর্ড হচ্ছে</string>
+    <string name="capture_scoring">আপনার চেষ্টা যাচাই হচ্ছে…</string>
+    <string name="capture_record">রেকর্ড</string>
+    <string name="capture_stop">থামান</string>
+    <string name="live_torso_angle">শরীরের কোণ %1$d°</string>
+    <string name="live_stand_still">স্থির দাঁড়ান…</string>
+    <string name="live_ready">প্রস্তুত</string>
+    <string name="live_ready_cm">প্রস্তুত — %1$d সেমি</string>
+    <string name="live_airborne">বাতাসে</string>
+    <string name="live_failed">চেষ্টাটি গোনা হয়নি</string>
+    <string name="camera_permission_title">ক্যামেরা প্রয়োজন</string>
+    <string name="camera_permission_body">পরীক্ষা রেকর্ড করতে অ্যাপের ক্যামেরা লাগবে। ভিডিও শুধু SAI-তে পাঠানো হয়।</string>
+    <string name="camera_permission_allow">ক্যামেরার অনুমতি দিন</string>
+    <string name="height_dialog_title">আপনার উচ্চতা</string>
+    <string name="height_dialog_body">লাফের উচ্চতা আপনার দাঁড়ানো উচ্চতার ভিত্তিতে মাপা হয়, তাই প্রথম লাফের আগে এটি দরকার।</string>
+    <string name="height_dialog_label">সেমিতে উচ্চতা</string>
+    <string name="height_dialog_invalid">%1$d থেকে %2$d সেমির মধ্যে উচ্চতা লিখুন</string>
+
+    <string name="result_not_scored">চেষ্টার স্কোর হয়নি</string>
+    <string name="result_replay_title">অ্যাপ কী দেখেছে</string>
+    <string name="result_replay_description">আপনার চেষ্টার সময় অ্যাপ যে শরীরের অবস্থানগুলি দেখেছে তার রিপ্লে</string>
+    <string name="result_frame_counter">ফ্রেম %1$d / %2$d</string>
+    <string name="result_tracking_title">ট্র্যাকিংয়ের মান</string>
+    <string name="result_tracking_detail">%1$d%% — ব্যবহৃত ফ্রেম: %2$d, বাদ: %3$d</string>
+    <string name="result_tracking_poor">বেশিরভাগ ফ্রেম ব্যবহার করা যায়নি। পুরো শরীর দেখা যায় এমনভাবে একটু পিছিয়ে যান, এবং আলো আছে এমন জায়গা বেছে নিন।</string>
+    <string name="result_summary_title">কী হয়েছে</string>
+    <string name="result_provisional_notice">এটি আপনার ফোনের অস্থায়ী স্কোর। SAI ভিডিও যাচাই করার পরে আপনার সরকারি ফলাফল নিশ্চিত হবে।</string>
+    <string name="summary_reps_counted">গোনা সিট-আপ: %1$d</string>
+    <string name="summary_partial_reps">গোনা হয়নি, পুরোপুরি ওঠেননি: %1$d</string>
+    <string name="summary_too_fast_reps">গোনা হয়নি, অতিরিক্ত দ্রুত: %1$d</string>
+    <string name="summary_jumps_measured">মাপা লাফ: %1$d</string>
+    <string name="summary_jumps_rejected">গোনা হয়নি এমন লাফ: %1$d</string>
+    <string name="summary_tracking_lost">শরীর দৃষ্টির বাইরে গেছে: %1$d বার</string>
+    <string name="invalid_generic">অ্যাপ এই চেষ্টার স্কোর করতে পারেনি। নির্দেশনা দেখে আবার চেষ্টা করুন।</string>
+    <string name="invalid_no_pose">অ্যাপ আপনাকে দেখতে পায়নি। পুরো শরীর দেখা যাচ্ছে কিনা নিশ্চিত করুন।</string>
+    <string name="invalid_no_start">শুরুর অবস্থান দেখা যায়নি। শুরু করার আগে পুরোপুরি শুয়ে পড়ুন।</string>
+    <string name="invalid_lost_track">লাফের সময় অ্যাপ আপনাকে দেখতে পায়নি। পুরো শরীর দৃষ্টির মধ্যে রাখুন।</string>
+    <string name="invalid_no_landing">ঠিকভাবে নামা দেখা যায়নি। যেখান থেকে শুরু করেছেন সেখানেই নামুন।</string>
+    <string name="invalid_no_reference">আপনার উচ্চতা মাপা যায়নি। লাফ দেওয়ার আগে গোনা শেষ পর্যন্ত স্থির দাঁড়ান।</string>
+    <string name="invalid_stopped_mid_jump">লাফের মাঝখানে রেকর্ডিং থেমে গেছে। থামান চাপার আগে নেমে আসুন।</string>
+    <string name="invalid_no_jump">কোনো লাফ দেখা যায়নি।</string>
+    <string name="invalid_moved">পরীক্ষার সময় আপনি বা ফোন নড়ে গেছেন। দুটোই স্থির রেখে আবার চেষ্টা করুন।</string>
+
+    <string name="sync_title">SAI-তে পাঠানো</string>
+    <string name="sync_none">এখনো কোনো পরীক্ষা রেকর্ড করা হয়নি।</string>
+    <string name="sync_all_sent">আপনার সব পরীক্ষা SAI-তে পৌঁছে গেছে।</string>
+    <string name="sync_uploading_count">পাঠানো হচ্ছে। বাকি: %1$d</string>
+    <string name="sync_waiting_count">সংযোগের অপেক্ষায়: %1$d</string>
+    <string name="sync_try_now">এখন চেষ্টা করুন</string>
+    <string name="sync_empty">আপনার রেকর্ড করা পরীক্ষা SAI-তে না পৌঁছানো পর্যন্ত এখানে দেখা যাবে।</string>
+    <string name="sync_see_result">SAI-এর ফলাফল দেখুন</string>
+    <string name="sync_failed_hint">এই পরীক্ষাটি পাঠানো যায়নি। নেটওয়ার্ক পেলে আবার পাঠান চাপুন।</string>
+    <string name="sync_recorded">এই ফোনে সংরক্ষিত</string>
+    <string name="sync_compressing">পাঠানোর প্রস্তুতি চলছে…</string>
+    <string name="sync_compressed">পাঠানোর জন্য প্রস্তুত</string>
+    <string name="sync_queued">সংযোগের অপেক্ষায়</string>
+    <string name="sync_uploading">SAI-তে পাঠানো হচ্ছে…</string>
+    <string name="sync_synced">SAI-তে পাঠানো হয়েছে ✓</string>
+    <string name="sync_failed">পাঠানো যায়নি</string>
+
+    <string name="profile_no_photo">কোনো ছবি নেই — পরীক্ষার ভিডিওতে আপনিই আছেন কিনা SAI নিশ্চিত করতে পারবে না।</string>
+    <string name="profile_add_photo">ছবি যোগ করুন</string>
+    <string name="profile_bests">সেরা স্কোর</string>
+    <string name="profile_bests_empty">SAI কোনো পরীক্ষা যাচাই করার পরে আপনার সেরা স্কোর এখানে দেখা যাবে।</string>
+    <string name="profile_results_empty">আপনার রেকর্ড করা পরীক্ষা SAI-তে পৌঁছানোর পরে এখানে দেখা যাবে।</string>
+    <string name="profile_open_result">ফলাফল খুলুন</string>
+    <string name="best_official">সরকারি</string>
+    <string name="best_not_approved">এখনো অনুমোদিত নয়</string>
+
+    <string name="result_title">ফলাফল</string>
+    <string name="score_official">সরকারি স্কোর</string>
+    <string name="score_server">SAI-এর মাপা স্কোর (এখনো সরকারি নয়)</string>
+    <string name="score_provisional">আপনার ফোনের স্কোর (অস্থায়ী)</string>
+    <string name="result_phone_counted">আপনার ফোন %1$s গুনেছে। SAI-এর মাপা স্কোরই গণ্য হবে।</string>
+    <string name="status_processing">SAI যাচাই করছে</string>
+    <string name="status_verified">SAI যাচাই করেছে — আধিকারিকের অনুমোদনের অপেক্ষায়</string>
+    <string name="status_flagged">SAI আধিকারিক পর্যালোচনা করছেন</string>
+    <string name="status_approved">SAI অনুমোদন করেছে</string>
+    <string name="status_rejected">গ্রহণ করা হয়নি</string>
+    <string name="status_resubmission">এই পরীক্ষাটি আবার রেকর্ড করুন</string>
+    <string name="status_unknown">অবস্থা জানা নেই</string>
+    <string name="review_approved">একজন SAI আধিকারিক এই ফলাফল অনুমোদন করেছেন</string>
+    <string name="review_rejected">একজন SAI আধিকারিক এই ফলাফল গ্রহণ করেননি</string>
+    <string name="review_resubmission">একজন SAI আধিকারিক আপনাকে এই পরীক্ষাটি আবার রেকর্ড করতে বলেছেন</string>
+    <string name="review_other">একজন SAI আধিকারিক এই ফলাফল পর্যালোচনা করেছেন</string>
+
+    <string name="benchmark_title">আপনার বয়সের দলের সঙ্গে তুলনা</string>
+    <string name="band_top_10" formatted="false">আপনার বয়সের দলে শীর্ষ 10%</string>
+    <string name="band_top_25" formatted="false">আপনার বয়সের দলে শীর্ষ 25%</string>
+    <string name="band_above_average">আপনার বয়সের দলের গড়ের উপরে</string>
+    <string name="band_below_average">অনুশীলন চালিয়ে যান — আপনি আপনার বয়সের দলের গড়ের দিকে এগোচ্ছেন</string>
+    <string name="benchmark_percentile">প্রায় পার্সেন্টাইল %1$d</string>
+    <string name="benchmark_next_goal">পরবর্তী লক্ষ্য: %1$s</string>
+    <string name="benchmark_group">দল: %1$s, বয়স %2$s</string>
+    <string name="benchmark_provisional">তুলনার এই সংখ্যাগুলি অস্থায়ী এবং এখনো SAI-এর সরকারি মান নয়। শুধু মোটামুটি ধারণা হিসেবে ব্যবহার করুন।</string>
+    <string name="benchmark_not_verified">SAI এই ফলাফল যাচাই করার পরে তুলনা দেখা যাবে।</string>
+    <string name="benchmark_no_cohort">আপনার বয়স ও লিঙ্গের জন্য এখনো কোনো তুলনার দল নেই।</string>
+
+    <string name="badges_title">ব্যাজ</string>
+    <string name="badges_streak_current">টানা সপ্তাহ: %1$d</string>
+    <string name="badges_streak_longest">সবচেয়ে লম্বা ধারা: %1$d</string>
+    <string name="badges_earned">পেয়েছেন</string>
+    <string name="badges_progress">অগ্রগতি: %1$d / %2$d</string>
+    <string name="badges_note">স্কোরের ব্যাজ শুধু SAI-যাচাই করা ফলাফলে মেলে। SAI যে পরীক্ষা গ্রহণ করে না, তার ব্যাজ সরিয়ে দেওয়া হয়।</string>
+    <string name="badge_first_test">প্রথম পরীক্ষা</string>
+    <string name="badge_first_test_desc">আপনার প্রথম পরীক্ষা রেকর্ড করে পাঠান</string>
+    <string name="badge_first_verified">SAI যাচাই করেছে</string>
+    <string name="badge_first_verified_desc">SAI দিয়ে একটি ফলাফল যাচাই করান</string>
+    <string name="badge_personal_best">নতুন রেকর্ড</string>
+    <string name="badge_personal_best_desc">যেকোনো পরীক্ষায় নিজের সেরা স্কোর ছাড়িয়ে যান</string>
+    <string name="badge_all_tests">সব-পারদর্শী</string>
+    <string name="badge_all_tests_desc">প্রতিটি পরীক্ষায় একটি যাচাই করা ফলাফল পান</string>
+    <string name="badge_streak_2">দুই সপ্তাহ টানা</string>
+    <string name="badge_streak_4">চার সপ্তাহ টানা</string>
+    <string name="badge_streak_8">আট সপ্তাহ টানা</string>
+    <string name="badge_streak_desc">টানা %1$d সপ্তাহ প্রতি সপ্তাহে অন্তত একটি পরীক্ষা রেকর্ড করুন</string>
+    <string name="badge_unknown">ব্যাজ</string>
+
+    <string name="leaderboard_title">লিডারবোর্ড</string>
+    <string name="leaderboard_my_state">আমার রাজ্য</string>
+    <string name="leaderboard_india">সারা ভারত</string>
+    <string name="leaderboard_cohort">%1$s, বয়স %2$s · %3$s</string>
+    <string name="leaderboard_you_rank">আপনার স্থান: %1$d (%2$s)</string>
+    <string name="leaderboard_you_visible">অন্য খেলোয়াড়রা এই লিডারবোর্ডে আপনাকে দেখতে পাবেন।</string>
+    <string name="leaderboard_you_hidden">আপনার স্থান শুধু আপনিই দেখতে পাবেন। অন্য খেলোয়াড়রা আপনাকে দেখতে পাবেন না।</string>
+    <string name="leaderboard_you_none">একজন SAI আধিকারিক আপনার কোনো ফলাফল অনুমোদন করলে আপনি এখানে দেখা যাবেন।</string>
+    <string name="leaderboard_change_visibility">কে আমাকে দেখতে পাবে তা বদলান</string>
+    <string name="leaderboard_empty">এই লিডারবোর্ডে এখনো কোনো খেলোয়াড় নেই।</string>
+    <string name="leaderboard_entry_spoken">স্থান %1$d, %2$s, %3$s, %4$s</string>
+    <string name="leaderboard_note">শুধু অনুমোদিত ফলাফলের র‍্যাঙ্কিং হয়। খেলোয়াড়দের প্রথম নাম ও পদবির আদ্যক্ষর দেখানো হয়।</string>
+
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_privacy">গোপনীয়তা</string>
+    <string name="settings_show_on_leaderboard">লিডারবোর্ডে আমাকে দেখান</string>
+    <string name="settings_visible_explainer">অন্য খেলোয়াড়রা আপনার প্রথম নাম, আদ্যক্ষর, রাজ্য এবং সেরা অনুমোদিত স্কোর দেখতে পাবেন।</string>
+    <string name="settings_hidden_explainer">আপনি লুকানো আছেন। অন্য খেলোয়াড়রা আপনাকে দেখতে পাবেন না, তবে আপনি নিজের স্থান দেখতে পাবেন।</string>
+    <string name="settings_error_save">সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="settings_data_note">আপনি এখানে যা-ই বেছে নিন, আপনার ভিডিও ও ছবি শুধু SAI আধিকারিকরা দেখেন।</string>
+    <string name="settings_sign_out">সাইন আউট</string>
+
+    <!-- Sprint 3: squat, push-up, bicep curl, lunge -->
+    <string name="test_squats">স্কোয়াট</string>
+    <string name="test_push_ups">পুশ-আপ</string>
+    <string name="test_bicep_curls">বাইসেপ কার্ল</string>
+    <string name="test_lunges">লাঞ্জ</string>
+    <string name="capture_hint_squats">ক্যামেরার দিকে পাশ ফিরে দাঁড়ান, পুরো শরীর যেন দেখা যায়। ঊরু মাটির সমান্তরাল না হওয়া পর্যন্ত নামুন, তারপর পুরোপুরি সোজা হয়ে দাঁড়ান।</string>
+    <string name="capture_hint_pushups">ক্যামেরার দিকে পাশ ফিরে প্ল্যাঙ্কের অবস্থানে আসুন, পুরো শরীর যেন দেখা যায়। মাথা থেকে গোড়ালি পর্যন্ত শরীর সোজা রাখুন।</string>
+    <string name="capture_hint_curls">ক্যামেরার দিকে মুখ করে দাঁড়ান, শরীরের উপরের অংশ ও কোমর যেন দেখা যায়। কনুই শরীরের পাশে রাখুন।</string>
+    <string name="capture_hint_lunges">ক্যামেরার দিকে পাশ ফিরে দাঁড়ান, পুরো শরীর যেন দেখা যায়। দুই হাঁটু প্রায় সমকোণ পর্যন্ত ভাঁজ করুন।</string>
+    <string name="setup_step_facing">ফোনের দিকে মুখ করে দাঁড়ান, যাতে আপনার মাথা, হাত ও কোমর দেখা যায়।</string>
+    <string name="diagram_squat_stand">শুরু: সোজা হয়ে দাঁড়ান</string>
+    <string name="diagram_squat_bottom">নিচে: ঊরু মাটির সমান্তরাল</string>
+    <string name="squat_step_stand">পা কাঁধের সমান ফাঁক করে সোজা হয়ে দাঁড়ান।</string>
+    <string name="squat_step_down">ঊরু মাটির সমান্তরাল না হওয়া পর্যন্ত হাঁটু ভাঁজ করুন এবং কোমর পিছনে ঠেলুন।</string>
+    <string name="squat_step_up">পরেরটির আগে পুরোপুরি সোজা হয়ে দাঁড়ান।</string>
+    <string name="squat_counts">ঊরু সমান্তরাল না হওয়া পর্যন্ত নেমে পুরোপুরি উঠে দাঁড়ালে তবেই স্কোয়াট গোনা হয়। আধা স্কোয়াট গোনা হয় না।</string>
+    <string name="diagram_pushup_top">শুরু: হাত সোজা, শরীর সোজা</string>
+    <string name="diagram_pushup_bottom">নিচে: বুক মাটির কাছে</string>
+    <string name="pushup_step_plank">প্ল্যাঙ্ক দিয়ে শুরু করুন: হাত কাঁধের নিচে, বাহু সোজা, শরীর এক সরলরেখায়।</string>
+    <string name="pushup_step_down">বুক মাটির কাছে না আসা পর্যন্ত কনুই ভাঁজ করুন।</string>
+    <string name="pushup_step_up">বাহু সোজা না হওয়া পর্যন্ত আবার উপরে ঠেলুন।</string>
+    <string name="pushup_counts">শরীর সোজা রেখে পুরো নিচে নেমে উপরে উঠলে তবেই পুশ-আপ গোনা হয়। কোমর ঝুলে পড়লে বা উঁচু হলে গোনা হয় না।</string>
+    <string name="diagram_curl_down">শুরু: হাত সোজা নিচে</string>
+    <string name="diagram_curl_up">উপরে: হাত কাঁধ পর্যন্ত</string>
+    <string name="curl_step_stand">হাত সোজা নিচে রেখে এবং কনুই শরীরের সাথে লাগিয়ে সোজা হয়ে দাঁড়ান।</string>
+    <string name="curl_step_up">একটি কনুই ভাঁজ করে হাত কাঁধ পর্যন্ত আনুন।</string>
+    <string name="curl_step_down">হাত আবার সোজা না হওয়া পর্যন্ত নামান।</string>
+    <string name="curl_counts">প্রতিটি কার্লে একই হাত ব্যবহার করুন। কনুই শরীরের পাশে রেখে পুরো উপরে ও নিচে গেলে তবেই কার্ল গোনা হয়।</string>
+    <string name="diagram_lunge_stand">শুরু: সোজা হয়ে দাঁড়ান</string>
+    <string name="diagram_lunge_bottom">নিচে: দুই হাঁটু ভাঁজ</string>
+    <string name="lunge_step_stand">সোজা হয়ে দাঁড়ান। এক পা দিয়ে সামনে লম্বা পা ফেলুন।</string>
+    <string name="lunge_step_down">পিছনের হাঁটু মাটির কাছে না আসা পর্যন্ত দুই হাঁটু ভাঁজ করুন।</string>
+    <string name="lunge_step_up">দুই পা সোজা না হওয়া পর্যন্ত আবার উঠে দাঁড়ান।</string>
+    <string name="lunge_counts">দুই হাঁটু যথেষ্ট ভাঁজ হলে এবং আবার উঠে দাঁড়ালে তবেই লাঞ্জ গোনা হয়। পায়ের মাঝে ভালো ফাঁক রাখুন — পা একসাথে রেখে ভাঁজ করা লাঞ্জ নয়।</string>
+    <string name="rep_step_repeat">সময় শেষ না হওয়া পর্যন্ত সঠিকভাবে যত পারেন করুন।</string>
+    <string name="live_joint_angle">জয়েন্টের কোণ %1$d°</string>
+    <string name="invalid_no_start_standing">শুরুর অবস্থান দেখা যায়নি। শুরু করার আগে ফোনের দিকে পাশ ফিরে সোজা হয়ে দাঁড়ান।</string>
+    <string name="invalid_no_start_plank">শুরুর অবস্থান দেখা যায়নি। শুরু করার আগে ফোনের দিকে পাশ ফিরে সোজা হাতে প্ল্যাঙ্ক করুন।</string>
+    <string name="invalid_no_start_curl">শুরুর অবস্থান দেখা যায়নি। শুরু করার আগে হাত সোজা রেখে ফোনের দিকে মুখ করে দাঁড়ান।</string>
+    <string name="summary_reps_counted_generic">গোনা রেপ: %1$d</string>
+    <string name="summary_partial_reps_generic">গোনা হয়নি, যথেষ্ট নিচে যায়নি: %1$d</string>
+    <string name="summary_form_rejected">গোনা হয়নি, ভুল ভঙ্গি: %1$d</string>
+    <string name="summary_form_warnings">গোনা হয়েছে, তবে ভঙ্গি দেখে নিন: %1$d</string>
+    <string name="summary_wrong_arm">গোনা হয়নি, অন্য হাত দিয়ে করা: %1$d</string>
+
+    <!-- Sprint 4: live form coaching and voice -->
+    <string name="cue_good_rep">ভালো রেপ — %1$d</string>
+    <string name="cue_depth_squat">আরও নিচে নামুন</string>
+    <string name="cue_depth_pushup">বুক আরও নিচে আনুন</string>
+    <string name="cue_depth_curl">পুরো উপরে পর্যন্ত ভাঁজ করুন</string>
+    <string name="cue_depth_lunge">হাঁটু আরও ভাঁজ করুন</string>
+    <string name="cue_depth_situp">পুরোপুরি উঠে বসুন</string>
+    <string name="cue_depth_generic">পুরো নড়াচড়াটি করুন</string>
+    <string name="cue_too_fast">ধীরে করুন</string>
+    <string name="cue_wrong_arm">একই হাত ব্যবহার করুন</string>
+    <string name="cue_start_position">শুরুর অবস্থানে আসুন</string>
+    <string name="cue_torso_lean">বুক উঁচু রাখুন</string>
+    <string name="cue_hips_sagging">কোমর উপরে তুলুন</string>
+    <string name="cue_hips_piked">কোমর নিচে নামান</string>
+    <string name="cue_not_in_plank">প্ল্যাঙ্কের অবস্থানে আসুন</string>
+    <string name="cue_elbow_flare">কনুই শরীরের পাশে রাখুন</string>
+    <string name="cue_stance_too_narrow">লম্বা পা ফেলুন</string>
+    <string name="cue_knee_past_toes">হাঁটু গোড়ালির উপরে রাখুন</string>
+    <string name="cue_feet_moved">পা স্থির রাখুন</string>
+    <string name="cue_body_swing">শরীর স্থির রাখুন</string>
+    <string name="form_title">ভঙ্গির মান</string>
+    <string name="form_good_reps">সঠিক ভঙ্গি: %2$d টির মধ্যে %1$d রেপ</string>
+    <string name="form_work_on">এটিতে মন দিন: %1$s</string>
+    <string name="form_all_good">প্রতিটি রেপ সঠিক ভঙ্গিতে হয়েছে। দারুণ!</string>
+    <string name="voice_on">কণ্ঠ: চালু</string>
+    <string name="voice_off">কণ্ঠ: বন্ধ</string>
+    <string name="voice_unavailable">এই ফোনে আপনার ভাষায় কণ্ঠে নির্দেশনা পাওয়া যায় না।</string>
+    <string name="voice_toggle_description">কণ্ঠে নির্দেশনা চালু বা বন্ধ করুন</string>
+
+    <!-- Sprint 5: gesture verification and camera reliability -->
+    <string name="gesture_title">দেখান যে আপনি প্রস্তুত</string>
+    <string name="gesture_raise_hand">এক হাত মাথার উপরে তুলে ধরে রাখুন</string>
+    <string name="gesture_raise_left">আপনার বাঁ হাত মাথার উপরে তুলে ধরে রাখুন</string>
+    <string name="gesture_raise_right">আপনার ডান হাত মাথার উপরে তুলে ধরে রাখুন</string>
+    <string name="gesture_both_hands">দুই হাত মাথার উপরে তুলে ধরে রাখুন</string>
+    <string name="gesture_hint_step_into_view">সামনে আসুন — ফোনকে আপনার পুরো শরীর দেখতে হবে</string>
+    <string name="gesture_hint_face_camera">ফোনের দিকে মুখ করুন</string>
+    <string name="gesture_hint_wrong_hand">ওটা অন্য হাত</string>
+    <string name="gesture_hint_both_hands">দয়া করে দুই হাত</string>
+    <string name="gesture_hint_hold">ধরে রাখুন…</string>
+    <string name="gesture_seconds_left">%1$d সেকেন্ড বাকি</string>
+    <string name="gesture_verified">প্রস্তুত — অবস্থানে আসুন</string>
+    <string name="gesture_failed_no_person">ফোন আপনাকে দেখতে পায়নি। এমন জায়গায় দাঁড়ান যেখানে আপনার পুরো শরীর দেখা যায়, তারপর আবার চেষ্টা করুন।</string>
+    <string name="gesture_failed_not_performed">ইশারাটি দেখা যায়নি। আবার চেষ্টা করুন এবং এক সেকেন্ড ধরে রাখুন।</string>
+    <string name="interrupted_backgrounded">অ্যাপ বন্ধ হওয়ায় বা স্ক্রিন বন্ধ হওয়ায় পরীক্ষা থেমে গেছে। কিছুই সেভ হয়নি — প্রস্তুত হলে আবার শুরু করুন।</string>
+    <string name="interrupted_recording_failed">রেকর্ডিং ব্যর্থ হয়েছে এবং সেভ হয়নি। দয়া করে আবার চেষ্টা করুন।</string>
+    <string name="interrupted_camera_failed">ক্যামেরা চালু হয়নি। ক্যামেরা ব্যবহার করছে এমন অন্য অ্যাপ বন্ধ করে আবার চেষ্টা করুন।</string>
+    <string name="action_start_again">আবার শুরু করুন</string>
+    <string name="action_retry_camera">ক্যামেরা আবার চেষ্টা করুন</string>
+    <string name="capture_cancel">প্রচেষ্টা বাতিল করুন</string>
+    <string name="camera_permission_denied_body">এই অ্যাপের জন্য ক্যামেরা বন্ধ আছে। সেটিংস খুলুন, অনুমতি-তে ট্যাপ করুন এবং ক্যামেরা চালু করুন।</string>
+    <string name="camera_permission_open_settings">সেটিংস খুলুন</string>
+    <string name="pose_model_failed">পোজ মডেল লোড হয়নি। অ্যাপটি আবার চালু করুন; বারবার এমন হলে আবার ইনস্টল করুন।</string>
+
+    <!-- Sprint 5: starting the test -->
+    <string name="instructions_starting">পরীক্ষা শুরু করা</string>
+    <string name="start_step_gesture">রেকর্ড চাপুন, তারপর স্ক্রিনে দেখানো হাতের ইশারাটি করুন এবং এক সেকেন্ড ধরে রাখুন। এতে ফোন বুঝবে আপনি প্রস্তুত।</string>
+    <string name="start_step_countdown">এরপর ৩-২-১ গণনা হবে। আপনার শুরুর অবস্থানে আসুন — গণনা শেষ হলেই রেকর্ডিং শুরু হবে।</string>
+
+    <!-- Sprint 6: practice mode -->
+    <string name="home_practice">অনুশীলন</string>
+    <string name="home_practice_note">যত খুশি অনুশীলন করুন। অনুশীলন আপনার অ্যাকাউন্টে ব্যক্তিগতভাবে সেভ হয় এবং কখনও অফিসিয়াল পরীক্ষা হিসেবে গোনা হয় না।</string>
+    <string name="practice_intro">যেকোনো পরীক্ষা যতবার খুশি অনুশীলন করুন। আপনার অনুশীলন আপনার অ্যাকাউন্টে সেভ হয়, তাই যে ফোনেই সাইন ইন করুন সেখানে পাবেন। শুধু আপনিই এটি দেখতে পারেন, এবং এটি কখনও অফিসিয়াল পরীক্ষা হিসেবে গোনা হয় না।</string>
+    <string name="practice_best">সেরা: %1$s</string>
+    <string name="practice_not_tried">এখনও চেষ্টা করা হয়নি</string>
+    <string name="practice_history">অনুশীলনের ইতিহাস</string>
+    <string name="practice_badge">অনুশীলন</string>
+    <string name="practice_notice">অনুশীলন প্রচেষ্টা — আপনার অ্যাকাউন্টে ব্যক্তিগতভাবে সেভ করা। শুধু আপনিই এটি দেখতে পারেন। এটি অফিসিয়াল পর্যালোচনার জন্য পাঠানো হয় না এবং অফিসিয়াল পরীক্ষা হিসেবে গোনা হয় না।</string>
+    <string name="practice_new_best">নতুন ব্যক্তিগত সেরা!</string>
+    <string name="practice_first_best">প্রথম স্কোর পাওয়া প্রচেষ্টা — এখন এটিকেই ছাড়াতে হবে।</string>
+    <string name="practice_your_best">আপনার সেরা: %1$s</string>
+    <string name="practice_vs_last_up">গতবারের চেয়ে %1$s বেশি</string>
+    <string name="practice_vs_last_down">গতবারের চেয়ে %1$s কম</string>
+    <string name="practice_vs_last_same">গতবারের মতোই</string>
+    <string name="history_empty">এখনও কোনো অনুশীলন প্রচেষ্টা নেই। অনুশীলন শুরু করতে একটি পরীক্ষা বেছে নিন।</string>
+    <string name="history_all">সব</string>
+    <string name="history_not_scored">স্কোর হয়নি</string>
+    <string name="history_form">ভঙ্গি %1$d%%</string>
+    <string name="history_personal_best">ব্যক্তিগত সেরা</string>
+    <string name="practice_no_replay">এই প্রচেষ্টা অন্য ফোনে রেকর্ড করা হয়েছিল। রিপ্লে সেই ফোনেই থাকে; স্কোর ও ভঙ্গির মতামত এখানে আছে।</string>
+
+    <!-- Sprint 7: assessment sessions -->
+    <string name="home_sessions_title">অফিসিয়াল মূল্যায়ন</string>
+    <string name="sessions_checking">মূল্যায়ন সেশন খোঁজা হচ্ছে…</string>
+    <string name="sessions_none">কোনো সক্রিয় মূল্যায়ন সেশন নেই</string>
+    <string name="sessions_none_note">SAI আপনার জন্য মূল্যায়ন সেশন খুললে এখানে দেখা যাবে। আপনি যেকোনো সময় অনুশীলন করতে পারেন।</string>
+    <string name="sessions_offline">সেশন খোঁজা যায়নি — সংযোগ নেই।</string>
+    <string name="session_open_until">%1$s পর্যন্ত খোলা</string>
+    <string name="session_start">শুরু করুন</string>
+    <string name="session_state_resubmit">আবার জমা দেওয়ার অনুরোধ</string>
+    <string name="session_state_waiting">রেকর্ড হয়েছে — পাঠানোর অপেক্ষায়</string>
+    <string name="session_state_submitted">জমা হয়েছে</string>
+    <string name="session_rules_title">সেশনের নিয়ম</string>
+    <string name="session_once_note">এটি অফিসিয়াল পরীক্ষা। এই সেশনে আপনি এটি শুধু একবার জমা দিতে পারবেন।</string>
+    <string name="official_badge">অফিসিয়াল</string>
+    <string name="session_blocked_submitted">আপনি এই সেশনের জন্য এই পরীক্ষা আগেই জমা দিয়েছেন। প্রতিটি পরীক্ষা একবারই জমা দেওয়া যায়।</string>
+    <string name="session_blocked_waiting">আপনি এই সেশনের জন্য এই পরীক্ষা আগেই রেকর্ড করেছেন। সিগন্যাল পেলেই এটি পাঠানো হবে।</string>
+    <string name="session_blocked_closed">এই মূল্যায়ন সেশন বন্ধ হয়ে গেছে।</string>
+    <string name="session_blocked_unknown">এই সেশন আর পাওয়া যাচ্ছে না। ফিরে গিয়ে আবার দেখুন।</string>
+
+    <!-- Sprint 8: identity, consent and profile completion -->
+    <string name="register_city">শহর / নগর / জেলা</string>
+    <string name="register_place">গ্রাম বা এলাকা (ঐচ্ছিক)</string>
+    <string name="register_achievements">কৃতিত্ব (ঐচ্ছিক)</string>
+    <string name="register_achievements_hint">যেমন: জেলা ১০০ মিটার, স্কুলের কাবাডি দল</string>
+    <string name="register_error_city">আপনার শহর, নগর বা জেলা লিখুন।</string>
+    <string name="consent_title">সম্মতি</string>
+    <string name="consent_registration_title">আপনার প্রোফাইল রাখা</string>
+    <string name="consent_registration_point_data">SAI এই ফর্মের তথ্য এবং আপনার অফিসিয়াল পরীক্ষার ফলাফল রাখে।</string>
+    <string name="consent_registration_point_use">এগুলি শুধু ফিটনেস মূল্যায়ন ও ক্রীড়া প্রতিভা খোঁজার জন্য ব্যবহার করা হয়।</string>
+    <string name="consent_registration_point_share">আপনার তথ্য শুধু SAI কর্মকর্তারা দেখেন। আপনি চালু করলে তবেই অন্য খেলোয়াড়রা লিডারবোর্ডে আপনার নাম দেখেন।</string>
+    <string name="consent_face_title">মুখ যাচাই</string>
+    <string name="consent_face_point_photo">অফিসিয়াল পরীক্ষায় আপনিই কিনা নিশ্চিত করতে SAI আপনার মুখের একটি ছবি এনক্রিপ্ট করে রাখে।</string>
+    <string name="consent_face_point_check">অফিসিয়াল পরীক্ষার আগে আপনি একটি দ্রুত ছবি তোলেন, যা সেটির সঙ্গে মেলানো হয়।</string>
+    <string name="consent_face_point_kept">পরীক্ষার আগে তোলা ছবি রাখা হয় না — শুধু মিলেছে কিনা সেটুকু রাখা হয়।</string>
+    <string name="consent_face_point_withdraw">আপনি যেকোনো সময় প্রোফাইল থেকে আপনার ছবি সরাতে পারেন। তখন অফিসিয়াল পরীক্ষার জন্য নতুন ছবি লাগবে।</string>
+    <string name="consent_guardian_note">খেলোয়াড়ের বয়স ১৮-র কম, তাই মা-বাবা বা অভিভাবককে সম্মতি দিতে হবে।</string>
+    <string name="consent_guardian_name">মা-বাবা বা অভিভাবকের নাম</string>
+    <string name="consent_agree_guardian">আমি মা-বাবা বা অভিভাবক এবং আমি সম্মত</string>
+    <string name="consent_agree_self">আমি সম্মত</string>
+    <string name="consent_error_agree">এগিয়ে যেতে সম্মতিটি পড়ুন ও স্বীকার করুন।</string>
+    <string name="consent_error_guardian">সম্মতি দেওয়া মা-বাবা বা অভিভাবকের নাম লিখুন।</string>
+    <string name="profile_achievements">কৃতিত্ব: %1$s</string>
+    <string name="profile_incomplete">আপনার প্রোফাইল এখনও অফিসিয়াল পরীক্ষার জন্য তৈরি নয়।</string>
+    <string name="profile_complete_action">আপনার প্রোফাইল সম্পূর্ণ করুন</string>
+    <string name="profile_remove_photo">আমার মুখের ছবি সরান</string>
+    <string name="profile_remove_photo_body">আপনার ছবি মুছে ফেলা হবে এবং মুখ যাচাই বন্ধ হবে। আপনি অনুশীলন করতে পারবেন, কিন্তু অফিসিয়াল পরীক্ষার জন্য নতুন ছবি লাগবে।</string>
+    <string name="profile_remove_photo_confirm">সরান</string>
+    <string name="complete_profile_title">আপনার প্রোফাইল সম্পূর্ণ করুন</string>
+    <string name="complete_profile_done">আপনার প্রোফাইল সম্পূর্ণ। আপনি অফিসিয়াল পরীক্ষা দিতে পারেন।</string>
+    <string name="complete_profile_where">আপনি কোথায় থাকেন?</string>
+    <string name="complete_profile_consent">অফিসিয়াল পরীক্ষার আগে আপনার প্রোফাইল রাখার জন্য SAI-এর সম্মতি প্রয়োজন।</string>
+    <string name="home_profile_incomplete">প্রোফাইল সম্পূর্ণ করুন</string>
+    <string name="home_profile_incomplete_note">অফিসিয়াল পরীক্ষার জন্য আপনার সম্মতি ও মুখের ছবি লাগবে। এক মিনিট লাগে।</string>
+    <string name="identity_title">নিশ্চিত করুন এটি আপনি</string>
+    <string name="identity_body">অফিসিয়াল পরীক্ষার আগে আপনার মুখের একটি দ্রুত ছবি তুলুন। এটি আপনার নিবন্ধনের ছবির সঙ্গে মেলানো হয়, তারপর মুছে ফেলা হয়।</string>
+    <string name="identity_camera_needed">এটি আপনি কিনা নিশ্চিত করতে ক্যামেরা লাগবে।</string>
+    <string name="identity_take_photo">ছবি তুলুন</string>
+    <string name="identity_retake">আরেকটি ছবি তুলুন</string>
+    <string name="identity_continue_anyway">এগিয়ে যান — একজন কর্মকর্তা যাচাই করবেন</string>
+    <string name="identity_continue">পরীক্ষায় এগিয়ে যান</string>
+    <string name="identity_no_face">আপনার মুখ স্পষ্ট দেখা যায়নি।</string>
+    <string name="identity_no_match">এই ছবিটি আপনার নিবন্ধনের ছবির সঙ্গে স্পষ্টভাবে মেলেনি।</string>
+    <string name="identity_tries_left">আবার চেষ্টা করুন — আর %1$d বার চেষ্টা বাকি।</string>
+    <string name="identity_may_continue">আপনি আবার চেষ্টা করতে পারেন, অথবা এগিয়ে যান এবং SAI কর্মকর্তা ছবিগুলি মিলিয়ে দেখবেন।</string>
+    <string name="identity_could_not_check">এখন আপনার ছবি যাচাই করা যায়নি। আপনি এগিয়ে যেতে পারেন; SAI কর্মকর্তা নিশ্চিত করবেন এটি আপনি।</string>
+    <string name="identity_check_later">সংযোগ নেই। সিগন্যাল পেলে আপনার ছবি যাচাই করা হবে। আপনি পরীক্ষা চালিয়ে যেতে পারেন।</string>
+    <string name="identity_needs_profile">অফিসিয়াল পরীক্ষার জন্য মুখ যাচাইয়ের সম্মতি ও নিবন্ধনের ছবি লাগবে।</string>
+    <string name="identity_failed">কিছু ভুল হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="identity_passed">ধন্যবাদ — এটি আপনিই।</string>
+    <string name="identity_tips">ভালো আলোয় ক্যামেরার দিকে তাকান · টুপি বা সানগ্লাস খুলুন · ফোন চোখের সমান উচ্চতায় ধরুন</string>
+
+    <!-- Sprint 9: offline-first sync -->
+    <string name="sync_offline_title">আপনি অফলাইনে আছেন</string>
+    <string name="sync_offline_body">আপনার পরীক্ষাগুলি এই ফোনে সংরক্ষিত আছে। সিগন্যাল পেলেই সেগুলি নিজে থেকে পাঠানো হবে — আপনি অ্যাপ বন্ধ করতে পারেন।</string>
+    <string name="home_sync_offline">সিগন্যাল নেই। আপনার পরীক্ষা সংরক্ষিত আছে এবং নিজে থেকে পাঠানো হবে।</string>
+    <string name="sync_waiting_to_submit">ভিডিও পাঠানো হয়েছে — পরীক্ষা জমা দেওয়া হচ্ছে…</string>
+    <string name="sync_submitted">SAI-তে জমা হয়েছে ✓</string>
+    <string name="sync_not_accepted">SAI গ্রহণ করেনি</string>
+    <string name="sync_not_accepted_hint">SAI এই পরীক্ষাটি গ্রহণ করেনি, এবং আবার পাঠালেও তা বদলাবে না। ভুল মনে হলে একজন SAI কর্মকর্তাকে জিজ্ঞাসা করুন।</string>
+    <string name="sync_progress_mb">%2$s-এর মধ্যে %1$s MB</string>
+    <string name="sync_failed_missing">রেকর্ডিংটি আর এই ফোনে নেই, তাই পাঠানো যাবে না। অনুগ্রহ করে পরীক্ষাটি আবার রেকর্ড করুন।</string>
+    <string name="sync_failed_sign_in">আবার সাইন ইন করুন, তারপর আবার চেষ্টা করুন-এ ট্যাপ করুন।</string>
+
+    <!-- Trials Day design: bib, tally, result slip. -->
+    <string name="bib_description">খেলোয়াড় নম্বর %1$s</string>
+    <string name="tally_description">%1$d গোনা হয়েছে, %2$d গোনা হয়নি</string>
+    <string name="tally_counted">গোনা হয়েছে</string>
+    <string name="tally_missed">গোনা হয়নি</string>
+    <string name="step_counted">আপনার ফোনে গোনা হয়েছে</string>
+    <string name="step_checked">SAI যাচাই করেছে</string>
+    <string name="step_approved">SAI কর্মকর্তা অনুমোদন করেছেন</string>
+    <string name="step_in_progress">চলছে</string>
+    <string name="step_waiting">অপেক্ষায়</string>
+    <string name="practice_never_counts">ব্যক্তিগত · কখনও অফিসিয়াল পরীক্ষা হিসেবে গোনা হয় না</string>
+
+    <!-- Sprint 15: results, history and benchmarking -->
+    <string name="history_filter_official">অফিসিয়াল</string>
+    <string name="history_filter_practice">অনুশীলন</string>
+    <string name="history_load_more">পুরনো ফলাফল দেখাও</string>
+    <string name="history_none">এখনও কোনো ফলাফল নেই। আপনার অফিসিয়াল টেস্ট ও অনুশীলন এখানে দেখা যাবে।</string>
+    <string name="history_official_test">অফিসিয়াল টেস্ট</string>
+    <string name="profile_recent_results">সাম্প্রতিক ফলাফল</string>
+    <string name="result_record_title">আপনার রেকর্ড</string>
+    <string name="result_date">তারিখ</string>
+    <string name="result_session">সেশন</string>
+    <string name="result_validity">গণ্য হবে?</string>
+    <string name="validity_pending">SAI-এর যাচাইয়ের অপেক্ষায়</string>
+    <string name="validity_counts">আপনার রেকর্ডে গণ্য হবে</string>
+    <string name="validity_under_review">SAI কর্মকর্তার সিদ্ধান্ত পর্যন্ত স্থগিত</string>
+    <string name="validity_does_not_count">গণ্য হবে না</string>
+    <string name="result_not_scored_by_sai">SAI ভিডিওর স্কোর করতে পারেনি: %1$s</string>
+    <string name="result_personal_best">ব্যক্তিগত সেরা</string>
+    <string name="result_best_this">এই ফলাফলই আপনার ব্যক্তিগত সেরা</string>
+    <string name="result_best_none">এখনও কোনো ব্যক্তিগত সেরা নেই। SAI যাচাই করার পরেই ফলাফল গণ্য হয়।</string>
+    <string name="result_previous">আগের প্রচেষ্টা</string>
+    <string name="result_previous_none">এই টেস্টে এটি আপনার প্রথম প্রচেষ্টা।</string>
+    <string name="result_form_unavailable">এখনও পাওয়া যায়নি। SAI আপনার ভিডিও যাচাই করার পরে ফর্মের মূল্যায়ন দেখাবে।</string>
+    <string name="result_form_from_sai">আপনার ভিডিওর SAI যাচাই থেকে ফর্ম স্কোর</string>
+    <string name="result_form_fault">%1$s · প্রভাবিত রেপ: %2$d</string>
+    <string name="benchmark_under_review">SAI কর্মকর্তা এই ফলাফল গ্রহণ করলে তুলনা এখানে দেখা যাবে।</string>
+    <string name="benchmark_not_counted">এই ফলাফল গণ্য হয় না, তাই এর তুলনা করা হয়নি।</string>
+    <string name="benchmark_norms_from">ব্যবহৃত মানদণ্ড: %1$s</string>
+    <string name="benchmark_all_india">সমগ্র ভারত</string>
+
+    <!-- Sprint 16: leaderboard filters -->
+    <string name="leaderboard_filter_place">কোথায়</string>
+    <string name="leaderboard_filter_age">বয়সের গ্রুপ</string>
+    <string name="leaderboard_filter_session">সেশন</string>
+    <string name="leaderboard_other_state">অন্য রাজ্য</string>
+    <string name="leaderboard_my_age">আমার বয়স (%1$s)</string>
+    <string name="leaderboard_my_age_plain">আমার বয়সের গ্রুপ</string>
+    <string name="leaderboard_all_ages">সব বয়স</string>
+    <string name="leaderboard_all_results">সব ফলাফল</string>
+    <string name="leaderboard_in_session">%1$s · সেশন: %2$s</string>
+    <string name="leaderboard_cohort_all_ages">%1$s, সব বয়স · %2$s</string>
+    <string name="leaderboard_show_more">আরও দেখাও</string>
+
+    <!-- Sprint 17: notifications -->
+    <string name="notif_session_opened_title">সেশন খোলা: %1$s</string>
+    <string name="notif_session_opened_body">আপনার অফিসিয়াল টেস্ট এখন খোলা। সেশন বন্ধ হওয়ার আগে রেকর্ড করুন।</string>
+    <string name="notif_session_ending_title">শীঘ্রই বন্ধ হবে: %1$s</string>
+    <string name="notif_session_ending_body">এই সেশনে আপনার কিছু টেস্ট এখনও বাকি। এটি শীঘ্রই বন্ধ হবে।</string>
+    <string name="notif_received_title">%1$s: পাওয়া গেছে</string>
+    <string name="notif_received_body">আপনার টেস্ট SAI পেয়েছে এবং ভিডিও যাচাই করছে।</string>
+    <string name="notif_verified_title">%1$s: SAI যাচাই করেছে</string>
+    <string name="notif_verified_body">আপনার স্কোর যাচাই হয়েছে। এরপর একজন আধিকারিক অনুমোদন করবেন।</string>
+    <string name="notif_flagged_title">%1$s: পর্যালোচনা চলছে</string>
+    <string name="notif_flagged_body">একজন SAI আধিকারিক আপনার টেস্ট দেখবেন। সিদ্ধান্ত হলে আমরা জানাব।</string>
+    <string name="notif_approved_title">%1$s: অনুমোদিত</string>
+    <string name="notif_approved_body">আপনার ফলাফল এখন অফিসিয়াল। দেখতে অ্যাপটি খুলুন।</string>
+    <string name="notif_rejected_title">%1$s: গ্রহণ করা হয়নি</string>
+    <string name="notif_rejected_body">এই ফলাফল গ্রহণ করা হয়নি। কারণ দেখতে অ্যাপটি খুলুন।</string>
+    <string name="notif_resubmission_title">%1$s: আবার রেকর্ড করুন</string>
+    <string name="notif_resubmission_body">একজন SAI আধিকারিক এই টেস্টটি আবার রেকর্ড করতে বলেছেন।</string>
+    <string name="notif_channel_name">ফলাফল ও সেশন</string>
+    <string name="notif_channel_description">যখন SAI কোনো টেস্ট যাচাই বা সিদ্ধান্ত করে, এবং যখন কোনো সেশন খোলে বা বন্ধ হতে চলেছে।</string>
+    <string name="notifications_title">বিজ্ঞপ্তি</string>
+    <string name="notifications_empty">এখনও কিছু নেই। টেস্ট যাচাই হলে এবং সেশন খুললে SAI আপনাকে এখানে জানাবে।</string>
+    <string name="notifications_mark_all">সব পড়া হয়েছে চিহ্নিত করুন</string>
+    <string name="notifications_older">পুরনোগুলো দেখাও</string>
+    <string name="notifications_open">খুলুন</string>
+    <string name="notifications_unread">পড়া হয়নি</string>
+    <string name="home_notifications_unread">নতুন বিজ্ঞপ্তি: %1$d</string>
+
+    <!-- Sprint 18: field tests -->
+    <string name="test_shuttle_run">শাটল দৌড় (4 × 10 মি)</string>
+    <string name="test_endurance_run">সহনশীলতা দৌড় (600 মি)</string>
+    <string name="field_invalid_not_enough_data">খুব কম রেকর্ড হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="field_invalid_low_sample_rate">এই ফোনের মোশন সেন্সর এই টেস্টের জন্য খুব ধীর।</string>
+    <string name="field_invalid_sensor_gap">দৌড়ের সময় মোশন সেন্সর থেমে গেছে। আবার চেষ্টা করুন।</string>
+    <string name="field_invalid_moved_before_start">আপনি GO-র আগে নড়েছেন। বিপ পর্যন্ত স্থির দাঁড়িয়ে থাকুন।</string>
+    <string name="field_invalid_wrong_turn_count">ফোন তিনটি বাঁক গোনেনি। প্রতিটি লাইনে পুরোপুরি ঘুরুন।</string>
+    <string name="field_invalid_leg_too_fast">একটি দৈর্ঘ্য অসম্ভব দ্রুত ছিল। প্রতিবার পুরো 10 মি দৌড়ান।</string>
+    <string name="field_invalid_too_fast">এই সময় সম্ভবের চেয়ে দ্রুত। আবার চেষ্টা করুন।</string>
+    <string name="field_invalid_no_finish">ফোন ফিনিশ খুঁজে পায়নি। শেষ লাইনের পরে থেমে স্থির দাঁড়ান।</string>
+    <string name="field_invalid_no_start_fix">শুরুতে GPS অবস্থান ছিল না। শুরু করার আগে GPS প্রস্তুত হওয়া পর্যন্ত অপেক্ষা করুন।</string>
+    <string name="field_invalid_gps_weak">GPS সিগন্যাল খুব দুর্বল। উঁচু বাড়ি ও গাছ থেকে দূরে, বাইরে দৌড়ান।</string>
+    <string name="field_invalid_gps_unreliable">দূরত্ব মাপার জন্য GPS অবস্থান খুব ঘন ঘন লাফিয়েছে।</string>
+    <string name="field_invalid_gps_gap">দৌড়ের সময় অনেকক্ষণ GPS ছিল না।</string>
+    <string name="field_invalid_distance_not_reached">দৌড় 600 মি-র আগে থেমে গেছে।</string>
+    <string name="field_invalid_not_on_foot">দৌড়ের পদক্ষেপ টের পাওয়া যায়নি। দৌড়ানোর সময় ফোন সঙ্গে রাখুন।</string>
+    <string name="field_setup_title">শুরু করার আগে</string>
+    <string name="field_shuttle_step_1">সমতল মাটিতে 10 মি দূরে দুটি লাইন চিহ্নিত করুন।</string>
+    <string name="field_shuttle_step_2">ফোন পকেটে বা কোমরবন্ধে রাখুন, বা এক হাতে শক্ত করে ধরুন।</string>
+    <string name="field_shuttle_step_3">একটি লাইনের পিছনে স্থির দাঁড়ান। ফোন GO বিপ দিলে দৌড়ান।</string>
+    <string name="field_shuttle_step_4">দূরের লাইনে গিয়ে দুবার ফিরে আসুন — 4 দৈর্ঘ্য, 3 বাঁক — তারপর লাইন পার হয়ে স্থির দাঁড়ান।</string>
+    <string name="field_endurance_step_1">কমপক্ষে 600 মি-র ট্র্যাক বা সমতল খোলা পথে বাইরে যান।</string>
+    <string name="field_endurance_step_2">GPS প্রস্তুত হওয়া পর্যন্ত এখানে অপেক্ষা করুন।</string>
+    <string name="field_endurance_step_3">দৌড়ানোর সময় ফোন সঙ্গে রাখুন। হাঁটাও চলবে।</string>
+    <string name="field_endurance_step_4">600 মি-তে সময় নিজে থেকেই থামবে। অ্যাপ খোলা রাখুন।</string>
+    <string name="field_no_gyroscope">এই ফোনে জাইরোস্কোপ নেই, তাই শাটল দৌড়ের বাঁক গুনতে পারবে না।</string>
+    <string name="field_location_why">সহনশীলতা দৌড় GPS দিয়ে দূরত্ব মাপে, তাই দৌড়ের সময় অ্যাপের আপনার অবস্থান দরকার।</string>
+    <string name="field_location_allow">অবস্থানের অনুমতি দিন</string>
+    <string name="field_gps_waiting">GPS খোঁজা হচ্ছে…</string>
+    <string name="field_gps_ready">GPS প্রস্তুত · নির্ভুলতা (মি): %1$d</string>
+    <string name="field_start">শুরু করুন</string>
+    <string name="field_stand_still">স্থির দাঁড়ান…</string>
+    <string name="field_turns_so_far">বাঁক: %1$d</string>
+    <string name="field_distance_so_far">এখন পর্যন্ত দূরত্ব (মি): %1$d</string>
+    <string name="field_running_shuttle">দৌড়ান! শেষ লাইনের পরে স্থির দাঁড়ালেই সময় থামবে।</string>
+    <string name="field_running_endurance">দৌড়ান! 600 মি-তে সময় নিজে থেকেই থামবে।</string>
+    <string name="field_stop">থামুন</string>
+    <string name="field_leg">দৈর্ঘ্য %1$d</string>
+    <string name="field_pace">গতি</string>
+    <string name="practice_field_title">মাঠের টেস্ট</string>
+    <string name="practice_field_note">ফোনের সেন্সর ও GPS দিয়ে সময়</string>
+
+    <!-- Sprint 19: progress, instructions, offline status -->
+    <string name="flow_identity">ছবি যাচাই</string>
+    <string name="flow_gesture">হাতের সংকেত</string>
+    <string name="flow_countdown">উল্টো গণনা</string>
+    <string name="flow_test">টেস্ট</string>
+    <string name="flow_upload">SAI-কে পাঠানো হয়েছে</string>
+    <string name="flow_step_of">ধাপ %1$d/%2$d · %3$s</string>
+    <string name="instructions_finishing">শেষ করা ও আপনার ফলাফল</string>
+    <string name="finish_step_reps">শেষ হলে Stop চাপুন। শুধু পুরো রেপ গোনা হয়; যেগুলো গোনা হয়নি সেগুলো কারণসহ স্ক্রিনে দেখা যায়।</string>
+    <string name="finish_step_jump">যতবার খুশি লাফান, প্রতিটি লাফের মাঝে স্থির দাঁড়ান, তারপর Stop চাপুন। আপনার সেরা লাফটি গোনা হয়।</string>
+    <string name="result_step_practice">আপনার ফলাফল সঙ্গে সঙ্গে দেখা যায়। অনুশীলন ব্যক্তিগত: এটি কখনও অফিসিয়াল টেস্ট হিসেবে গোনা হয় না।</string>
+    <string name="result_step_official">আপনার ফোনের গণনা সঙ্গে সঙ্গে দেখা যায়। তারপর SAI ভিডিও যাচাই করে এবং একজন আধিকারিক ফলাফল অনুমোদন করেন। অ্যাপ আপনাকে জানাবে।</string>
+    <string name="field_result_step">আপনার সময় সঙ্গে সঙ্গে দেখা যায়। অফিসিয়াল দৌড় সেন্সর রেকর্ডসহ SAI-কে পাঠানো হয়, যাচাই হয় এবং একজন আধিকারিক অনুমোদন করেন।</string>
+    <string name="field_waiting_to_send">এই ফোনে সংরক্ষিত — সিগন্যাল পেলে SAI-কে পাঠানো হবে</string>
+    <string name="field_pace_value">প্রতি কিমি %1$s</string>
+
+    <!-- Redesign: entry flow, sign-up steps and the tab bar -->
+    <string name="bib_label">চেস্ট নম্বর</string>
+    <string name="splash_tagline">আপনার ফোনে ফিটনেস পরীক্ষা, SAI যাচাই করে</string>
+    <string name="welcome_tag">SAI কর্মকর্তারা যাচাই করেন</string>
+    <string name="welcome_title">আপনার ট্রায়াল, আপনার ফোনে</string>
+    <string name="welcome_body">যেকোনো জায়গা থেকে অফিশিয়াল ফিটনেস পরীক্ষা রেকর্ড করুন। আপনার ফোন সঙ্গে সঙ্গে স্কোর দেয়; SAI তা যাচাই করে ফলাফল নিশ্চিত করে।</string>
+    <string name="welcome_create">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="welcome_sign_in">আমার আগে থেকেই অ্যাকাউন্ট আছে</string>
+    <string name="onboarding_skip">এড়িয়ে যান</string>
+    <string name="signin_title">আবার স্বাগতম</string>
+    <string name="create_phone_title">আপনার মোবাইল নম্বর</string>
+    <string name="create_phone_body">নম্বরটি আপনার কিনা নিশ্চিত করতে আমরা একটি কোড পাঠাব। সাইন ইন করতে আপনি এই নম্বরটিই ব্যবহার করবেন।</string>
+    <string name="login_code_title">কোডটি লিখুন</string>
+    <string name="login_code_sent">আমরা %1$s নম্বরে কোড পাঠিয়েছি</string>
+    <string name="register_about_title">আপনার সম্পর্কে</string>
+    <string name="register_place_title">আপনি কোথায় থাকেন</string>
+    <string name="register_place_body">আপনার রাজ্যই আপনার আঞ্চলিক লিডারবোর্ড এবং কোন SAI দল আপনার পরীক্ষা যাচাই করবে তা ঠিক করে।</string>
+    <string name="register_body_title">উচ্চতা ও ওজন</string>
+    <string name="register_body_body">ভার্টিক্যাল জাম্প মাপতে আপনার উচ্চতা লাগবে। ওজন দেওয়া ঐচ্ছিক।</string>
+    <string name="register_consent_body">আপনি কীসে সম্মতি দিচ্ছেন তা পড়ুন। আপনার বয়স ১৮-র কম হলে, বাবা-মা বা অভিভাবককে সম্মতি দিতে হবে।</string>
+    <string name="action_continue">চালিয়ে যান</string>
+    <string name="ready_title">সব প্রস্তুত</string>
+    <string name="ready_body">এটি আপনার চেস্ট নম্বর। SAI কর্মকর্তারা আপনার ফলাফলের পাশে এই একই নম্বর দেখেন।</string>
+    <string name="ready_action">হোমে যান</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_progress">অগ্রগতি</string>
+    <string name="nav_tests">পরীক্ষা</string>
+    <string name="nav_ranks">র‍্যাঙ্ক</string>
+    <string name="nav_profile">প্রোফাইল</string>
+
+    <!-- Redesign: home and tests -->
+    <string name="home_greeting">নমস্কার, %1$s</string>
+    <string name="home_greeting_anon">নমস্কার</string>
+    <string name="home_activity_title">আপনার কার্যকলাপ</string>
+    <string name="home_tests_tried">চেষ্টা করা পরীক্ষা</string>
+    <string name="home_tests_tried_value">অনুশীলন: %1$d/%2$d</string>
+    <string name="home_uploads_title">আপলোড</string>
+    <string name="home_uploads_all_sent">সব পাঠানো হয়েছে</string>
+    <string name="home_view_all">সব দেখুন</string>
+    <string name="tests_title">পরীক্ষা</string>
+    <string name="tests_camera_title">ক্যামেরা পরীক্ষা</string>
+
+    <!-- Redesign: test instructions -->
+    <string name="instructions_stat_camera">ক্যামেরা</string>
+    <string name="instructions_stat_side_on">পাশ থেকে</string>
+    <string name="instructions_stat_facing">সামনে থেকে</string>
+    <string name="instructions_stat_distance">২–৩ মিটার</string>
+    <string name="instructions_stat_distance_label">দূরত্ব</string>
+    <string name="instructions_stat_signal">হাতের সংকেত</string>
+    <string name="instructions_stat_signal_label">শুরু করতে</string>
+
+    <!-- Redesign: results -->
+    <string name="result_complete_title">পরীক্ষা সম্পূর্ণ!</string>
+    <string name="result_complete_practice">দারুণ। দেখুন কেমন হলো।</string>
+    <string name="result_complete_official">দারুণ। আপনার পরীক্ষা যাচাইয়ের জন্য SAI-এর কাছে যাচ্ছে।</string>
+    <string name="result_not_scored_title">এবার স্কোর হয়নি</string>
+    <string name="result_not_scored_body">কারণ এবং কী বদলাতে হবে তা নিচে আছে। তারপর আবার চেষ্টা করুন।</string>
+
+    <!-- Redesign: leaderboard podium -->
+    <string name="leaderboard_place_1">প্রথম</string>
+    <string name="leaderboard_place_2">দ্বিতীয়</string>
+    <string name="leaderboard_place_3">তৃতীয়</string>
+
+    <!-- Redesign: profile -->
+    <string name="profile_age_value">বয়স %1$d</string>
+    <string name="profile_stat_height">উচ্চতা</string>
+    <string name="profile_stat_state">রাজ্য</string>
+</resources>

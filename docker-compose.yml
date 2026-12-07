@@ -10,10 +10,132 @@ services:
       POSTGRES_PASSWORD: f4all_password
 
     ports:
-      - "5433:5432"
+      # 5433 on the host so an existing local Postgres is not shadowed.
+      - "5434:5432"
 
     volumes:
       - f4all_postgres_data:/var/lib/postgresql/data
 
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U f4all_user -d f4all_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Celery broker and result backend for server-side re-verification (Sprint 5).
+  redis:
+    image: redis:7-alpine
+    container_name: f4all-redis
+    restart: unless-stopped
+
+    ports:
+      - "6380:6379"
+
+    # Verification jobs are re-queued from the database by
+    # `python -m app.cli reverify-pending`, so the broker is a cache rather than
+    # a system of record and does not need persistence.
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ------------------------------------------------------------------
+  # The backend itself. Behind the "app" profile, so `docker compose up`
+  # still starts only the databases for running the API from a virtualenv;
+  # `docker compose --profile app up --build` runs the whole stack.
+  # ------------------------------------------------------------------
+
+  # Applies migrations once, then exits. The API and worker wait for it.
+  migrate:
+    profiles: ["app"]
+    build: ./backend
+    command: ["alembic", "upgrade", "head"]
+    environment: &backend_env
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql+psycopg://f4all_user:f4all_password@postgres:5432/f4all_db
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_LOCAL_PATH: /app/var/storage
+      UPLOAD_STAGING_PATH: /app/var/uploads
+      PUBLIC_BASE_URL: http://localhost:${F4ALL_API_PORT:-8000}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    profiles: ["app"]
+    # Sprint 23: brought back after a crash or a host restart.
+    restart: unless-stopped
+    build: ./backend
+    environment: *backend_env
+    ports:
+      - "${F4ALL_API_PORT:-8000}:8000"
+    volumes:
+      - f4all_storage:/app/var
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+
+  # Server-side re-verification. Shares the API's storage so it can read the
+  # uploaded videos; in production both use S3 instead.
+  worker:
+    profiles: ["app"]
+    restart: unless-stopped
+    build: ./backend
+    command: ["celery", "-A", "app.worker:celery_app", "worker", "--loglevel=info", "--concurrency=2"]
+    environment: *backend_env
+    volumes:
+      - f4all_storage:/app/var
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+
+  # Sprint 17: finds events in the database and delivers athlete notifications.
+  # Separate from the API and the worker, so if it stops, nothing else does.
+  notifier:
+    profiles: ["app"]
+    restart: unless-stopped
+    build: ./backend
+    command: ["python", "-m", "app.notifications.dispatch"]
+    environment: *backend_env
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  # Sprint 23: re-queues verification jobs a crashed worker took down with it.
+  # 20 minutes is past the task's 15-minute hard limit, so a slow job that is
+  # still running is never queued a second time; if one were, only the latest
+  # claim may write a verdict (tasks.py).
+  requeue:
+    profiles: ["app"]
+    restart: unless-stopped
+    build: ./backend
+    command: ["sh", "-c", "while true; do python -m app.cli reverify-pending --older-than-minutes 20; sleep 300; done"]
+    environment: *backend_env
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  # Sprint 20: deletes personal data past its retention period, once a day
+  # (services/retention.py; periods in docs/PRIVACY.md).
+  retention:
+    profiles: ["app"]
+    restart: unless-stopped
+    build: ./backend
+    command: ["sh", "-c", "while true; do python -m app.cli retention; sleep 86400; done"]
+    environment: *backend_env
+    volumes:
+      - f4all_storage:/app/var
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
 volumes:
   f4all_postgres_data:
+  f4all_storage:

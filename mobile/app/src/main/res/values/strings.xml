@@ -1,3 +1,709 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English (default). Every string here must exist in values-hi, values-ta and
+  values-bn with the same format arguments; TranslationCompletenessTest fails the
+  build otherwise.
+
+  Counts are phrased as "Label: 3" rather than "3 test(s)" on purpose. Plural
+  rules differ between these languages, and a neutral form reads correctly in
+  all of them.
+-->
 <resources>
     <string name="app_name">SAI Sports Talent Assessment</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_next">Next</string>
+    <string name="action_ok">OK</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_play">Play</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_try_again">Try again</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Errors -->
+    <string name="error_load">Could not load this. Please try again.</string>
+    <string name="error_network">No connection. Check your signal and try again.</string>
+    <string name="error_rate_limited">Too many attempts. Please wait a minute and try again.</string>
+    <string name="error_server">SAI\'s server is having a problem. Please try again later.</string>
+    <string name="error_session_expired">Your session has ended. Please sign in again.</string>
+
+    <!-- Tests and units -->
+    <string name="test_sit_ups">Sit-ups</string>
+    <string name="test_vertical_jump">Vertical jump</string>
+    <string name="test_unknown">Test</string>
+    <string name="unit_reps">reps</string>
+    <string name="unit_cm">cm</string>
+    <string name="unit_seconds">seconds</string>
+    <string name="unit_blank"></string>
+
+    <!-- Genders -->
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+    <string name="gender_all">All</string>
+
+    <!-- Navigation -->
+    <string name="nav_badges">Badges</string>
+    <string name="nav_leaderboard">Leaderboard</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+    <string name="onboarding_1_title">Show SAI what you can do</string>
+    <string name="onboarding_1_body">Record official fitness tests with your phone, wherever you are. You do not need to travel to a centre.</string>
+    <string name="onboarding_2_title">Your phone\'s score is only the start</string>
+    <string name="onboarding_2_body">Your phone shows a score straight away. SAI then checks your video, and an SAI official approves the result. Only an approved result is official.</string>
+    <string name="onboarding_3_title">Your videos stay private</string>
+    <string name="onboarding_3_body">Only SAI officials can watch your test videos. Other athletes never see them, and your name appears on leaderboards only if you choose.</string>
+    <string name="onboarding_start">Get started</string>
+
+    <!-- Home -->
+    <string name="home_sync">Sent to SAI</string>
+    <string name="home_sync_waiting">Waiting to send: %1$d</string>
+    <string name="home_provisional_note">Scores on your phone are provisional. SAI confirms the official result.</string>
+
+    <!-- Login -->
+    <string name="login_body">We will send a code to your phone to confirm it is you.</string>
+    <string name="login_phone_label">Mobile number</string>
+    <string name="login_code_label">%1$d-digit code</string>
+    <string name="login_dev_code">Test server: your code is %1$s</string>
+    <string name="login_send_code">Send code</string>
+    <string name="login_verify">Verify</string>
+    <string name="login_resend">Send the code again</string>
+    <string name="login_resend_in">Send again (wait: %1$d)</string>
+    <string name="login_change_number">Change number</string>
+    <string name="login_error_phone">Enter a 10-digit mobile number</string>
+    <string name="login_error_send">Could not send the code. Please try again.</string>
+    <string name="login_error_code_length">Enter the full code</string>
+    <string name="login_error_code_wrong">That code is wrong or has expired</string>
+
+    <!-- Registration -->
+    <string name="register_name">Full name</string>
+    <string name="register_dob_choose">Choose your date of birth</string>
+    <string name="register_dob_value">Date of birth: %1$s</string>
+    <string name="register_gender">Gender</string>
+    <string name="register_region_choose">Choose your state or union territory</string>
+    <string name="register_height">Height (cm)</string>
+    <string name="register_weight">Weight (kg, optional)</string>
+    <string name="register_cohort_note">Your date of birth and gender decide which age group you are compared with, and cannot be changed later in the app.</string>
+    <string name="register_submit">Create profile</string>
+    <string name="register_error_name">Enter your name</string>
+    <string name="register_error_dob">Choose your date of birth</string>
+    <string name="register_error_dob_future">Date of birth cannot be in the future</string>
+    <string name="register_error_age">Athletes aged %1$d to %2$d can register</string>
+    <string name="register_error_gender">Choose a gender</string>
+    <string name="register_error_region">Choose your state or union territory</string>
+    <string name="register_error_height">Enter your height in cm</string>
+    <string name="register_error_height_range">Height should be between %1$d and %2$d cm</string>
+    <string name="register_error_weight">Weight must be a number</string>
+    <string name="register_error_weight_range">Weight should be between %1$d and %2$d kg</string>
+    <string name="register_error_exists">This phone number already has a profile</string>
+    <string name="register_error_generic">Could not create your profile. Please check your details.</string>
+
+    <!-- Registration photo -->
+    <string name="photo_title">Add your photo</string>
+    <string name="photo_body">SAI uses this photo to confirm that the person in your test videos is you. Face the camera in good light, without a cap or sunglasses.</string>
+    <string name="photo_privacy">Your photo is stored privately and is only seen by SAI officials checking your results.</string>
+    <string name="photo_take">Take photo</string>
+    <string name="photo_skip">Skip for now</string>
+    <string name="photo_error_none">No photo was taken. Try again, or skip for now.</string>
+    <string name="photo_error_unreadable">That photo could not be read. Please try again.</string>
+    <string name="photo_error_upload">Could not upload your photo. Please try again.</string>
+
+    <!-- Instructions -->
+    <string name="instructions_setup">Set up your phone</string>
+    <string name="instructions_movement">How to do the test</string>
+    <string name="instructions_start">I am ready — start</string>
+    <string name="diagram_setup">Diagram: phone on a steady stand, two to three metres away from the athlete, who is side-on to it</string>
+    <string name="setup_step_distance">Place the phone 2 to 3 metres away, at about waist height.</string>
+    <string name="setup_step_steady">Keep the phone completely still. Lean it on something or ask someone to hold it steady.</string>
+    <string name="setup_step_side_on">Stand or lie side-on to the phone, with your whole body visible from head to feet.</string>
+    <string name="setup_step_light">Use a bright place. Avoid standing with a window or the sun behind you.</string>
+    <string name="diagram_situp_down">Start: lie back, knees bent</string>
+    <string name="diagram_situp_up">Top: sit all the way up</string>
+    <string name="situp_step_lie">Lie on your back with your knees bent and feet flat on the ground.</string>
+    <string name="situp_step_up">Sit all the way up until your chest is close to your knees.</string>
+    <string name="situp_step_down">Lie all the way back down before the next one.</string>
+    <string name="situp_step_repeat">Do as many as you can until the time ends.</string>
+    <string name="situp_counts">A sit-up counts only if you sit all the way up and lie all the way back. Half sit-ups are not counted.</string>
+    <string name="diagram_jump_stand">Start: stand still</string>
+    <string name="diagram_jump_peak">Jump straight up</string>
+    <string name="jump_step_still">Stand completely still during the 3-2-1 countdown. This lets the app measure your height.</string>
+    <string name="jump_step_jump">Jump straight up as high as you can.</string>
+    <string name="jump_step_land">Land on the same spot where you started.</string>
+    <string name="jump_step_repeat">You may jump more than once. Your best jump counts.</string>
+    <string name="jump_counts">Do not step towards or away from the phone during the test — the measurement will be wrong and the attempt will not count.</string>
+
+    <!-- Capture -->
+    <string name="capture_hint_situps">Lie down side-on to the camera with your whole body visible. Sit all the way up each time.</string>
+    <string name="capture_hint_jump">Stand side-on, whole body in view. Stay still for the countdown, then jump.</string>
+    <string name="capture_recording">● Recording</string>
+    <string name="capture_scoring">Checking your attempt…</string>
+    <string name="capture_record">Record</string>
+    <string name="capture_stop">Stop</string>
+    <string name="live_torso_angle">Body angle %1$d°</string>
+    <string name="live_stand_still">Stand still…</string>
+    <string name="live_ready">Ready</string>
+    <string name="live_ready_cm">Ready — %1$d cm</string>
+    <string name="live_airborne">In the air</string>
+    <string name="live_failed">Attempt not counted</string>
+    <string name="camera_permission_title">Camera needed</string>
+    <string name="camera_permission_body">The app needs your camera to record the test. The video is sent only to SAI.</string>
+    <string name="camera_permission_allow">Allow camera</string>
+    <string name="height_dialog_title">Your height</string>
+    <string name="height_dialog_body">Jump height is measured against your standing height, so we need it before your first jump.</string>
+    <string name="height_dialog_label">Height in cm</string>
+    <string name="height_dialog_invalid">Enter a height between %1$d and %2$d cm</string>
+
+    <!-- Results on the phone -->
+    <string name="result_not_scored">Attempt not scored</string>
+    <string name="result_replay_title">What the app saw</string>
+    <string name="result_replay_description">Replay of the body positions the app tracked during your attempt</string>
+    <string name="result_frame_counter">Frame %1$d of %2$d</string>
+    <string name="result_tracking_title">Tracking quality</string>
+    <string name="result_tracking_detail">%1$d%% — frames used: %2$d, skipped: %3$d</string>
+    <string name="result_tracking_poor">Most frames could not be used. Move further back so your whole body is in view, and use a bright place.</string>
+    <string name="result_summary_title">What happened</string>
+    <string name="result_provisional_notice">This is a provisional score from your phone. Your official result is confirmed after SAI checks the video.</string>
+    <string name="summary_reps_counted">Sit-ups counted: %1$d</string>
+    <string name="summary_partial_reps">Not counted, did not sit all the way up: %1$d</string>
+    <string name="summary_too_fast_reps">Not counted, too fast to be real: %1$d</string>
+    <string name="summary_jumps_measured">Jumps measured: %1$d</string>
+    <string name="summary_jumps_rejected">Jumps not counted: %1$d</string>
+    <string name="summary_tracking_lost">Times your body went out of view: %1$d</string>
+    <string name="invalid_generic">The app could not score this attempt. Check the instructions and try again.</string>
+    <string name="invalid_no_pose">The app could not see you. Make sure your whole body is in view.</string>
+    <string name="invalid_no_start">The start position was not seen. Lie all the way back before starting.</string>
+    <string name="invalid_lost_track">The app lost sight of you during the jump. Keep your whole body in view.</string>
+    <string name="invalid_no_landing">No clean landing was seen. Land on the spot where you started.</string>
+    <string name="invalid_no_reference">Could not measure your standing height. Stand still for the countdown before jumping.</string>
+    <string name="invalid_stopped_mid_jump">Recording stopped during a jump. Land before pressing Stop.</string>
+    <string name="invalid_no_jump">No jump was seen.</string>
+    <string name="invalid_moved">You or the phone moved during the test. Keep both still and try again.</string>
+
+    <!-- Sync -->
+    <string name="sync_title">Sent to SAI</string>
+    <string name="sync_none">No tests recorded yet.</string>
+    <string name="sync_all_sent">All your tests have reached SAI.</string>
+    <string name="sync_uploading_count">Sending now. Left to send: %1$d</string>
+    <string name="sync_waiting_count">Waiting for a connection: %1$d</string>
+    <string name="sync_try_now">Try now</string>
+    <string name="sync_empty">Tests you record appear here until SAI has them.</string>
+    <string name="sync_see_result">See SAI result</string>
+    <string name="sync_failed_hint">This test could not be sent. Tap Retry when you have signal.</string>
+    <string name="sync_recorded">Saved on this phone</string>
+    <string name="sync_compressing">Preparing to send…</string>
+    <string name="sync_compressed">Ready to send</string>
+    <string name="sync_queued">Waiting for a connection</string>
+    <string name="sync_uploading">Sending to SAI…</string>
+    <string name="sync_synced">Sent to SAI ✓</string>
+    <string name="sync_failed">Could not send</string>
+
+    <!-- Profile -->
+    <string name="profile_no_photo">No photo on file — SAI cannot confirm it is you in your test videos.</string>
+    <string name="profile_add_photo">Add photo</string>
+    <string name="profile_bests">Personal bests</string>
+    <string name="profile_bests_empty">Your best scores appear here once SAI has checked a test.</string>
+    <string name="profile_results_empty">Tests you record appear here after they reach SAI.</string>
+    <string name="profile_open_result">Open result</string>
+    <string name="best_official">Official</string>
+    <string name="best_not_approved">Not yet approved</string>
+
+    <!-- Server result -->
+    <string name="result_title">Result</string>
+    <string name="score_official">Official score</string>
+    <string name="score_server">Score measured by SAI (not yet official)</string>
+    <string name="score_provisional">Your phone\'s score (provisional)</string>
+    <string name="result_phone_counted">Your phone counted %1$s. The score measured by SAI is the one that counts.</string>
+    <string name="status_processing">Being checked by SAI</string>
+    <string name="status_verified">Checked by SAI — waiting for official approval</string>
+    <string name="status_flagged">Being reviewed by an SAI official</string>
+    <string name="status_approved">Approved by SAI</string>
+    <string name="status_rejected">Not accepted</string>
+    <string name="status_resubmission">Please record this test again</string>
+    <string name="status_unknown">Status unknown</string>
+    <string name="review_approved">An SAI official approved this result</string>
+    <string name="review_rejected">An SAI official did not accept this result</string>
+    <string name="review_resubmission">An SAI official has asked you to record this test again</string>
+    <string name="review_other">An SAI official reviewed this result</string>
+
+    <!-- Benchmarks -->
+    <string name="benchmark_title">Compared with your age group</string>
+    <string name="band_top_10" formatted="false">Top 10% for your age group</string>
+    <string name="band_top_25" formatted="false">Top 25% for your age group</string>
+    <string name="band_above_average">Above average for your age group</string>
+    <string name="band_below_average">Keep training — you are building towards the average for your age group</string>
+    <string name="benchmark_percentile">Around percentile %1$d</string>
+    <string name="benchmark_next_goal">Next goal: %1$s</string>
+    <string name="benchmark_group">Group: %1$s, age %2$s</string>
+    <string name="benchmark_provisional">These comparison figures are provisional and are not SAI\'s official standards yet. Use them only as a rough guide.</string>
+    <string name="benchmark_not_verified">Your comparison appears after SAI checks this result.</string>
+    <string name="benchmark_no_cohort">There is no comparison group for your age and gender yet.</string>
+
+    <!-- Badges -->
+    <string name="badges_title">Badges</string>
+    <string name="badges_streak_current">Weeks in a row: %1$d</string>
+    <string name="badges_streak_longest">Your longest run: %1$d</string>
+    <string name="badges_earned">Earned</string>
+    <string name="badges_progress">Progress: %1$d of %2$d</string>
+    <string name="badges_note">Badges for scores count only results SAI has checked. A test SAI does not accept removes its badges.</string>
+    <string name="badge_first_test">First test</string>
+    <string name="badge_first_test_desc">Record and send your first test</string>
+    <string name="badge_first_verified">Checked by SAI</string>
+    <string name="badge_first_verified_desc">Have a result checked by SAI</string>
+    <string name="badge_personal_best">Personal best</string>
+    <string name="badge_personal_best_desc">Beat your own best score in any test</string>
+    <string name="badge_all_tests">All-rounder</string>
+    <string name="badge_all_tests_desc">Have a checked result in every test</string>
+    <string name="badge_streak_2">Two-week streak</string>
+    <string name="badge_streak_4">Four-week streak</string>
+    <string name="badge_streak_8">Eight-week streak</string>
+    <string name="badge_streak_desc">Record at least one test every week for %1$d weeks in a row</string>
+    <string name="badge_unknown">Badge</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard_title">Leaderboard</string>
+    <string name="leaderboard_my_state">My state</string>
+    <string name="leaderboard_india">All of India</string>
+    <string name="leaderboard_cohort">%1$s, age %2$s · %3$s</string>
+    <string name="leaderboard_you_rank">Your position: %1$d (%2$s)</string>
+    <string name="leaderboard_you_visible">Other athletes can see you on this leaderboard.</string>
+    <string name="leaderboard_you_hidden">Only you can see your position. Other athletes cannot see you.</string>
+    <string name="leaderboard_you_none">You will appear here once an SAI official approves one of your results.</string>
+    <string name="leaderboard_change_visibility">Change who can see me</string>
+    <string name="leaderboard_empty">No athletes on this leaderboard yet.</string>
+    <string name="leaderboard_entry_spoken">Position %1$d, %2$s, %3$s, %4$s</string>
+    <string name="leaderboard_note">Only approved results are ranked. Athletes are shown by first name and initial.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_show_on_leaderboard">Show me on leaderboards</string>
+    <string name="settings_visible_explainer">Other athletes can see your first name, initial, state and best approved score.</string>
+    <string name="settings_hidden_explainer">You are hidden. Other athletes cannot see you, but you can still see your own position.</string>
+    <string name="settings_error_save">Could not save. Please try again.</string>
+    <string name="settings_data_note">Your videos and photo are seen only by SAI officials, whatever you choose here.</string>
+    <string name="settings_sign_out">Sign out</string>
+
+    <!-- Sprint 3: squat, push-up, bicep curl, lunge -->
+    <string name="test_squats">Squats</string>
+    <string name="test_push_ups">Push-ups</string>
+    <string name="test_bicep_curls">Bicep curls</string>
+    <string name="test_lunges">Lunges</string>
+    <string name="capture_hint_squats">Stand side-on to the camera with your whole body visible. Go down until your thighs are level, then stand all the way up.</string>
+    <string name="capture_hint_pushups">Get into a plank side-on to the camera with your whole body visible. Keep your body straight from head to heels.</string>
+    <string name="capture_hint_curls">Stand facing the camera with your upper body and hips visible. Keep your elbows by your sides.</string>
+    <string name="capture_hint_lunges">Stand side-on to the camera with your whole body visible. Bend both knees until they are close to a right angle.</string>
+    <string name="setup_step_facing">Stand facing the phone, with your head, arms and hips visible.</string>
+    <string name="diagram_squat_stand">Start: stand tall</string>
+    <string name="diagram_squat_bottom">Bottom: thighs level with the ground</string>
+    <string name="squat_step_stand">Stand tall with your feet shoulder-width apart.</string>
+    <string name="squat_step_down">Bend your knees and push your hips back until your thighs are level with the ground.</string>
+    <string name="squat_step_up">Stand all the way back up before the next one.</string>
+    <string name="squat_counts">A squat counts only if you go down until your thighs are level and stand all the way back up. Half squats are not counted.</string>
+    <string name="diagram_pushup_top">Start: straight arms, straight body</string>
+    <string name="diagram_pushup_bottom">Bottom: chest close to the ground</string>
+    <string name="pushup_step_plank">Start in a plank: hands under your shoulders, arms straight, body in a straight line.</string>
+    <string name="pushup_step_down">Bend your elbows until your chest is close to the ground.</string>
+    <string name="pushup_step_up">Push back up until your arms are straight.</string>
+    <string name="pushup_counts">A push-up counts only if you go all the way down and up with your body straight. Push-ups with sagging or raised hips are not counted.</string>
+    <string name="diagram_curl_down">Start: arm straight down</string>
+    <string name="diagram_curl_up">Top: hand up to the shoulder</string>
+    <string name="curl_step_stand">Stand tall with your arms straight down and your elbows against your sides.</string>
+    <string name="curl_step_up">Bend one elbow and bring your hand up to your shoulder.</string>
+    <string name="curl_step_down">Lower it until your arm is straight again.</string>
+    <string name="curl_counts">Use the same arm for every curl. A curl counts only if you go all the way up and down with your elbow by your side.</string>
+    <string name="diagram_lunge_stand">Start: stand tall</string>
+    <string name="diagram_lunge_bottom">Bottom: both knees bent</string>
+    <string name="lunge_step_stand">Stand tall. Take a long step forward with one foot.</string>
+    <string name="lunge_step_down">Bend both knees until your back knee is close to the ground.</string>
+    <string name="lunge_step_up">Push back up until both legs are straight.</string>
+    <string name="lunge_counts">A lunge counts only if both knees bend far enough and you stand back up. Keep your feet well apart — bending with your feet together is not a lunge.</string>
+    <string name="rep_step_repeat">Do as many as you can with good form until the time ends.</string>
+    <string name="live_joint_angle">Joint angle %1$d°</string>
+    <string name="invalid_no_start_standing">The start position was not seen. Stand tall, side-on to the phone, before starting.</string>
+    <string name="invalid_no_start_plank">The start position was not seen. Hold a straight-arm plank, side-on to the phone, before starting.</string>
+    <string name="invalid_no_start_curl">The start position was not seen. Stand facing the phone with your arms straight before starting.</string>
+    <string name="summary_reps_counted_generic">Reps counted: %1$d</string>
+    <string name="summary_partial_reps_generic">Not counted, not deep enough: %1$d</string>
+    <string name="summary_form_rejected">Not counted, incorrect form: %1$d</string>
+    <string name="summary_form_warnings">Counted, but check your form: %1$d</string>
+    <string name="summary_wrong_arm">Not counted, done with the other arm: %1$d</string>
+
+    <!-- Sprint 4: live form coaching and voice -->
+    <string name="cue_good_rep">Good rep — %1$d</string>
+    <string name="cue_depth_squat">Go lower</string>
+    <string name="cue_depth_pushup">Lower your chest</string>
+    <string name="cue_depth_curl">Curl all the way up</string>
+    <string name="cue_depth_lunge">Bend your knees more</string>
+    <string name="cue_depth_situp">Sit all the way up</string>
+    <string name="cue_depth_generic">Use the full movement</string>
+    <string name="cue_too_fast">Slow down</string>
+    <string name="cue_wrong_arm">Use the same arm</string>
+    <string name="cue_start_position">Get into the start position</string>
+    <string name="cue_torso_lean">Keep your chest up</string>
+    <string name="cue_hips_sagging">Lift your hips</string>
+    <string name="cue_hips_piked">Lower your hips</string>
+    <string name="cue_not_in_plank">Get into a plank</string>
+    <string name="cue_elbow_flare">Keep your elbow in</string>
+    <string name="cue_stance_too_narrow">Take a longer step</string>
+    <string name="cue_knee_past_toes">Keep your knee over your ankle</string>
+    <string name="cue_feet_moved">Keep your feet still</string>
+    <string name="cue_body_swing">Keep your body still</string>
+    <string name="form_title">Form quality</string>
+    <string name="form_good_reps">Good form: %1$d of %2$d reps</string>
+    <string name="form_work_on">Work on: %1$s</string>
+    <string name="form_all_good">Every rep had good form. Well done!</string>
+    <string name="voice_on">Voice: on</string>
+    <string name="voice_off">Voice: off</string>
+    <string name="voice_unavailable">Voice coaching is not available in your language on this phone.</string>
+    <string name="voice_toggle_description">Turn spoken coaching on or off</string>
+
+    <!-- Sprint 5: gesture verification and camera reliability -->
+    <string name="gesture_title">Show you are ready</string>
+    <string name="gesture_raise_hand">Raise one hand above your head and hold it</string>
+    <string name="gesture_raise_left">Raise your LEFT hand above your head and hold it</string>
+    <string name="gesture_raise_right">Raise your RIGHT hand above your head and hold it</string>
+    <string name="gesture_both_hands">Raise both hands above your head and hold them</string>
+    <string name="gesture_hint_step_into_view">Step into view — the phone must see your whole body</string>
+    <string name="gesture_hint_face_camera">Turn to face the phone</string>
+    <string name="gesture_hint_wrong_hand">That is the other hand</string>
+    <string name="gesture_hint_both_hands">Both hands, please</string>
+    <string name="gesture_hint_hold">Hold it…</string>
+    <string name="gesture_seconds_left">%1$d s left</string>
+    <string name="gesture_verified">Ready — get into position</string>
+    <string name="gesture_failed_no_person">The phone could not see you. Stand where your whole body is in view, then try again.</string>
+    <string name="gesture_failed_not_performed">The gesture was not seen. Try again, and hold it for a second.</string>
+    <string name="interrupted_backgrounded">The test stopped because the app was closed or the screen turned off. Nothing was saved — start again when you are ready.</string>
+    <string name="interrupted_recording_failed">The recording failed and was not saved. Please try again.</string>
+    <string name="interrupted_camera_failed">The camera did not start. Close any other app using the camera, then retry.</string>
+    <string name="action_start_again">Start again</string>
+    <string name="action_retry_camera">Retry camera</string>
+    <string name="capture_cancel">Cancel attempt</string>
+    <string name="camera_permission_denied_body">Camera access is turned off for this app. Open settings, tap Permissions, and allow Camera.</string>
+    <string name="camera_permission_open_settings">Open settings</string>
+    <string name="pose_model_failed">The pose model could not load. Restart the app; if this keeps happening, reinstall it.</string>
+
+    <!-- Sprint 5: starting the test -->
+    <string name="instructions_starting">Starting the test</string>
+    <string name="start_step_gesture">Press Record, then make the hand signal shown on screen and hold it for a second. It tells the phone you are ready.</string>
+    <string name="start_step_countdown">A 3-2-1 countdown follows. Get into your start position — recording begins when it ends.</string>
+
+    <!-- Sprint 6: practice mode -->
+    <string name="home_practice">Practice</string>
+    <string name="home_practice_note">Train as often as you like. Practice is saved privately to your account and never counts as an official test.</string>
+    <string name="practice_intro">Practise any test as many times as you like. Your practice is saved to your account, so it is there on any phone you sign in on. Only you can see it, and it never counts as an official test.</string>
+    <string name="practice_best">Best: %1$s</string>
+    <string name="practice_not_tried">Not tried yet</string>
+    <string name="practice_history">Practice history</string>
+    <string name="practice_badge">PRACTICE</string>
+    <string name="practice_notice">Practice attempt — saved privately to your account. Only you can see it. It is not sent for official review and does not count as an official test.</string>
+    <string name="practice_new_best">New personal best!</string>
+    <string name="practice_first_best">First scored attempt — this is now your best to beat.</string>
+    <string name="practice_your_best">Your best: %1$s</string>
+    <string name="practice_vs_last_up">%1$s more than last time</string>
+    <string name="practice_vs_last_down">%1$s less than last time</string>
+    <string name="practice_vs_last_same">Same as last time</string>
+    <string name="history_empty">No practice attempts yet. Choose a test to start practising.</string>
+    <string name="history_all">All</string>
+    <string name="history_not_scored">Not scored</string>
+    <string name="history_form">Form %1$d%%</string>
+    <string name="history_personal_best">Personal best</string>
+    <string name="practice_no_replay">This attempt was recorded on another phone. The replay stays on that phone; the score and form feedback are here.</string>
+
+    <!-- Sprint 7: assessment sessions -->
+    <string name="home_sessions_title">Official assessment</string>
+    <string name="sessions_checking">Checking for assessment sessions…</string>
+    <string name="sessions_none">No active assessment session</string>
+    <string name="sessions_none_note">When SAI opens an assessment session for you, it will appear here. You can practise any time.</string>
+    <string name="sessions_offline">Could not check for sessions — no connection.</string>
+    <string name="session_open_until">Open until %1$s</string>
+    <string name="session_start">Start</string>
+    <string name="session_state_resubmit">Resubmission requested</string>
+    <string name="session_state_waiting">Recorded — waiting to send</string>
+    <string name="session_state_submitted">Submitted</string>
+    <string name="session_rules_title">Session rules</string>
+    <string name="session_once_note">This is an official test. You can submit it only once in this session.</string>
+    <string name="official_badge">OFFICIAL</string>
+    <string name="session_blocked_submitted">You have already submitted this test for this session. Each test can be submitted once.</string>
+    <string name="session_blocked_waiting">You have already recorded this test for this session. It will be sent when you have signal.</string>
+    <string name="session_blocked_closed">This assessment session is closed.</string>
+    <string name="session_blocked_unknown">This session is no longer available. Go back and check again.</string>
+
+    <!-- Sprint 8: identity, consent and profile completion -->
+    <string name="register_city">City / town / district</string>
+    <string name="register_place">Village or area (optional)</string>
+    <string name="register_achievements">Achievements (optional)</string>
+    <string name="register_achievements_hint">For example: district 100 m, school kabaddi team</string>
+    <string name="register_error_city">Enter your city, town or district.</string>
+    <string name="consent_title">Consent</string>
+    <string name="consent_registration_title">Keeping your profile</string>
+    <string name="consent_registration_point_data">SAI keeps the details on this form and your official test results.</string>
+    <string name="consent_registration_point_use">They are used only to assess fitness and find sporting talent.</string>
+    <string name="consent_registration_point_share">Only SAI officials see your details. Other athletes see your name on a leaderboard only if you turn that on.</string>
+    <string name="consent_face_title">Face verification</string>
+    <string name="consent_face_point_photo">SAI keeps one photo of your face, encrypted, to confirm it is you in official tests.</string>
+    <string name="consent_face_point_check">Before an official test you take a quick photo, which is compared with it.</string>
+    <string name="consent_face_point_kept">The photo taken before a test is not kept — only whether it matched.</string>
+    <string name="consent_face_point_withdraw">You can remove your photo at any time from your profile. Official tests then need a new photo.</string>
+    <string name="consent_guardian_note">The athlete is under 18, so a parent or guardian must give consent.</string>
+    <string name="consent_guardian_name">Parent or guardian\'s name</string>
+    <string name="consent_agree_guardian">I am the parent or guardian and I agree</string>
+    <string name="consent_agree_self">I agree</string>
+    <string name="consent_error_agree">Please read and agree to the consent to continue.</string>
+    <string name="consent_error_guardian">Enter the name of the parent or guardian giving consent.</string>
+    <string name="profile_achievements">Achievements: %1$s</string>
+    <string name="profile_incomplete">Your profile is not ready for official tests yet.</string>
+    <string name="profile_complete_action">Complete your profile</string>
+    <string name="profile_remove_photo">Remove my face photo</string>
+    <string name="profile_remove_photo_body">Your photo will be deleted and face verification switched off. You can still practise, but official tests need a new photo.</string>
+    <string name="profile_remove_photo_confirm">Remove</string>
+    <string name="complete_profile_title">Complete your profile</string>
+    <string name="complete_profile_done">Your profile is complete. You can take official tests.</string>
+    <string name="complete_profile_where">Where do you live?</string>
+    <string name="complete_profile_consent">SAI needs consent to keep your profile before you take official tests.</string>
+    <string name="home_profile_incomplete">Finish your profile</string>
+    <string name="home_profile_incomplete_note">Official tests need your consent and a face photo. It takes a minute.</string>
+    <string name="identity_title">Confirm it\'s you</string>
+    <string name="identity_body">Before an official test, take a quick photo of your face. It is checked against your registration photo and then deleted.</string>
+    <string name="identity_camera_needed">The camera is needed to confirm it\'s you.</string>
+    <string name="identity_take_photo">Take photo</string>
+    <string name="identity_retake">Take another photo</string>
+    <string name="identity_continue_anyway">Continue — an official will check</string>
+    <string name="identity_continue">Continue to the test</string>
+    <string name="identity_no_face">We couldn\'t see your face clearly.</string>
+    <string name="identity_no_match">This photo didn\'t clearly match your registration photo.</string>
+    <string name="identity_tries_left">Try again — %1$d tries left.</string>
+    <string name="identity_may_continue">You can try again, or continue and an SAI official will compare the photos.</string>
+    <string name="identity_could_not_check">Your photo couldn\'t be checked right now. You can continue; an SAI official will confirm it\'s you.</string>
+    <string name="identity_check_later">No connection. Your photo will be checked when you have signal. You can continue with the test.</string>
+    <string name="identity_needs_profile">Official tests need your consent to face verification and a registration photo.</string>
+    <string name="identity_failed">Something went wrong. Please try again.</string>
+    <string name="identity_passed">Thanks — it\'s you.</string>
+    <string name="identity_tips">Face the camera in good light · Remove cap or sunglasses · Hold the phone at eye level</string>
+
+    <!-- Sprint 9: offline-first sync -->
+    <string name="sync_offline_title">You\'re offline</string>
+    <string name="sync_offline_body">Your tests are saved on this phone. They will be sent automatically when you have signal — you can close the app.</string>
+    <string name="home_sync_offline">No signal. Your tests are saved and will be sent automatically.</string>
+    <string name="sync_waiting_to_submit">Video sent — submitting the test…</string>
+    <string name="sync_submitted">Submitted to SAI ✓</string>
+    <string name="sync_not_accepted">Not accepted by SAI</string>
+    <string name="sync_not_accepted_hint">SAI did not accept this test, and sending it again will not change that. Ask an SAI official if you think this is wrong.</string>
+    <string name="sync_progress_mb">%1$s of %2$s MB</string>
+    <string name="sync_failed_missing">The recording is no longer on this phone, so it cannot be sent. Please record the test again.</string>
+    <string name="sync_failed_sign_in">Sign in again, then tap Retry.</string>
+
+    <!-- Trials Day design: bib, tally, result slip. -->
+    <string name="bib_description">Athlete number %1$s</string>
+    <string name="tally_description">%1$d counted, %2$d not counted</string>
+    <string name="tally_counted">Counted</string>
+    <string name="tally_missed">Not counted</string>
+    <string name="step_counted">Counted on your phone</string>
+    <string name="step_checked">Checked by SAI</string>
+    <string name="step_approved">Approved by an SAI official</string>
+    <string name="step_in_progress">In progress</string>
+    <string name="step_waiting">Waiting</string>
+    <string name="practice_never_counts">Private · never counts as an official test</string>
+
+    <!-- Sprint 15: results, history and benchmarking -->
+    <string name="history_filter_official">Official</string>
+    <string name="history_filter_practice">Practice</string>
+    <string name="history_load_more">Show older results</string>
+    <string name="history_none">No results yet. Your official tests and your practice appear here.</string>
+    <string name="history_official_test">Official test</string>
+    <string name="profile_recent_results">Recent results</string>
+    <string name="result_record_title">Your record</string>
+    <string name="result_date">Date</string>
+    <string name="result_session">Session</string>
+    <string name="result_validity">Counts?</string>
+    <string name="validity_pending">Waiting for SAI\'s check</string>
+    <string name="validity_counts">Counts towards your record</string>
+    <string name="validity_under_review">On hold until an SAI official decides</string>
+    <string name="validity_does_not_count">Does not count</string>
+    <string name="result_not_scored_by_sai">SAI could not score the video: %1$s</string>
+    <string name="result_personal_best">Personal best</string>
+    <string name="result_best_this">This result is your personal best</string>
+    <string name="result_best_none">No personal best yet. A result counts once SAI has checked it.</string>
+    <string name="result_previous">Previous attempt</string>
+    <string name="result_previous_none">This is your first attempt at this test.</string>
+    <string name="result_form_unavailable">Not available yet. SAI\'s form check appears after it checks your video.</string>
+    <string name="result_form_from_sai">Form score from SAI\'s check of your video</string>
+    <string name="result_form_fault">%1$s · reps affected: %2$d</string>
+    <string name="benchmark_under_review">Your comparison appears if an SAI official accepts this result.</string>
+    <string name="benchmark_not_counted">This result does not count, so it is not compared.</string>
+    <string name="benchmark_norms_from">Norms used: %1$s</string>
+    <string name="benchmark_all_india">All India</string>
+
+    <!-- Sprint 16: leaderboard filters -->
+    <string name="leaderboard_filter_place">Where</string>
+    <string name="leaderboard_filter_age">Age group</string>
+    <string name="leaderboard_filter_session">Session</string>
+    <string name="leaderboard_other_state">Other state</string>
+    <string name="leaderboard_my_age">My age (%1$s)</string>
+    <string name="leaderboard_my_age_plain">My age group</string>
+    <string name="leaderboard_all_ages">All ages</string>
+    <string name="leaderboard_all_results">All results</string>
+    <string name="leaderboard_in_session">%1$s · Session: %2$s</string>
+    <string name="leaderboard_cohort_all_ages">%1$s, all ages · %2$s</string>
+    <string name="leaderboard_show_more">Show more</string>
+
+    <!-- Sprint 17: notifications -->
+    <string name="notif_session_opened_title">Session open: %1$s</string>
+    <string name="notif_session_opened_body">Your official tests are open now. Record them before the session closes.</string>
+    <string name="notif_session_ending_title">Closing soon: %1$s</string>
+    <string name="notif_session_ending_body">You still have tests to record in this session. It closes soon.</string>
+    <string name="notif_received_title">%1$s: received</string>
+    <string name="notif_received_body">SAI has your test and is checking the video.</string>
+    <string name="notif_verified_title">%1$s: checked by SAI</string>
+    <string name="notif_verified_body">Your score has been checked. An official will approve it next.</string>
+    <string name="notif_flagged_title">%1$s: being reviewed</string>
+    <string name="notif_flagged_body">An SAI official will look at your test. We will tell you when it is decided.</string>
+    <string name="notif_approved_title">%1$s: approved</string>
+    <string name="notif_approved_body">Your result is now official. Open the app to see it.</string>
+    <string name="notif_rejected_title">%1$s: not accepted</string>
+    <string name="notif_rejected_body">This result was not accepted. Open the app to see why.</string>
+    <string name="notif_resubmission_title">%1$s: please record again</string>
+    <string name="notif_resubmission_body">An SAI official asked you to record this test again.</string>
+    <string name="notif_channel_name">Results and sessions</string>
+    <string name="notif_channel_description">When SAI checks or decides a test, and when a session opens or is closing.</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">Nothing yet. SAI will tell you here when your tests are checked and when sessions open.</string>
+    <string name="notifications_mark_all">Mark all as read</string>
+    <string name="notifications_older">Show older</string>
+    <string name="notifications_open">Open</string>
+    <string name="notifications_unread">Unread</string>
+    <string name="home_notifications_unread">New notifications: %1$d</string>
+
+    <!-- Sprint 18: field tests -->
+    <string name="test_shuttle_run">Shuttle run (4 × 10 m)</string>
+    <string name="test_endurance_run">Endurance run (600 m)</string>
+    <string name="field_invalid_not_enough_data">Too little was recorded. Try again.</string>
+    <string name="field_invalid_low_sample_rate">This phone\'s motion sensor is too slow for this test.</string>
+    <string name="field_invalid_sensor_gap">The motion sensor stopped during the run. Try again.</string>
+    <string name="field_invalid_moved_before_start">You moved before GO. Stand still until the beep.</string>
+    <string name="field_invalid_wrong_turn_count">The phone did not count three turns. Turn fully at each line.</string>
+    <string name="field_invalid_leg_too_fast">A length was impossibly quick. Run the full 10 m each time.</string>
+    <string name="field_invalid_too_fast">That time is faster than is possible. Try again.</string>
+    <string name="field_invalid_no_finish">The phone did not find the finish. Stop and stand still after the last line.</string>
+    <string name="field_invalid_no_start_fix">No GPS position at the start. Wait for GPS ready before starting.</string>
+    <string name="field_invalid_gps_weak">GPS signal too weak. Run outdoors, away from tall buildings and trees.</string>
+    <string name="field_invalid_gps_unreliable">GPS positions jumped too often to measure the distance.</string>
+    <string name="field_invalid_gps_gap">GPS was lost for too long during the run.</string>
+    <string name="field_invalid_distance_not_reached">The run stopped before 600 m.</string>
+    <string name="field_invalid_not_on_foot">No running steps were felt. Carry the phone while you run.</string>
+    <string name="field_setup_title">Before you start</string>
+    <string name="field_shuttle_step_1">Mark two lines 10 m apart on flat ground.</string>
+    <string name="field_shuttle_step_2">Put the phone in a pocket or waistband, or hold it firmly in one hand.</string>
+    <string name="field_shuttle_step_3">Stand still behind a line. Run when the phone beeps GO.</string>
+    <string name="field_shuttle_step_4">Run to the far line and back twice — 4 lengths, 3 turns — then run through the line and stand still.</string>
+    <string name="field_endurance_step_1">Go outdoors to a track or a flat open route of at least 600 m.</string>
+    <string name="field_endurance_step_2">Wait here until the GPS is ready.</string>
+    <string name="field_endurance_step_3">Carry the phone while you run. Walking is allowed.</string>
+    <string name="field_endurance_step_4">The time stops by itself at 600 m. Keep the app open.</string>
+    <string name="field_no_gyroscope">This phone has no gyroscope, so it cannot count the turns of a shuttle run.</string>
+    <string name="field_location_why">The endurance run measures distance with GPS, so the app needs your location during the run.</string>
+    <string name="field_location_allow">Allow location</string>
+    <string name="field_gps_waiting">Finding GPS…</string>
+    <string name="field_gps_ready">GPS ready · accuracy (m): %1$d</string>
+    <string name="field_start">Start</string>
+    <string name="field_stand_still">Stand still…</string>
+    <string name="field_turns_so_far">Turns: %1$d</string>
+    <string name="field_distance_so_far">Distance so far (m): %1$d</string>
+    <string name="field_running_shuttle">Run! The time stops when you stand still after the last line.</string>
+    <string name="field_running_endurance">Run! The time stops by itself at 600 m.</string>
+    <string name="field_stop">Stop</string>
+    <string name="field_leg">Length %1$d</string>
+    <string name="field_pace">Pace</string>
+    <string name="practice_field_title">Field tests</string>
+    <string name="practice_field_note">Timed by the phone\'s sensors and GPS</string>
+
+    <!-- Sprint 19: progress, instructions, offline status -->
+    <string name="flow_identity">Photo check</string>
+    <string name="flow_gesture">Hand signal</string>
+    <string name="flow_countdown">Countdown</string>
+    <string name="flow_test">Test</string>
+    <string name="flow_upload">Sent to SAI</string>
+    <string name="flow_step_of">Step %1$d/%2$d · %3$s</string>
+    <string name="instructions_finishing">Finishing, and your result</string>
+    <string name="finish_step_reps">When you have finished, press Stop. Only full reps count; the screen shows any that did not, and why.</string>
+    <string name="finish_step_jump">Jump as many times as you like, standing still between jumps, then press Stop. Your best jump counts.</string>
+    <string name="result_step_practice">You see your result at once. Practice is private: it never counts as an official test.</string>
+    <string name="result_step_official">You see your phone\'s count at once. SAI then checks the video, and an official approves the result. The app tells you when.</string>
+    <string name="field_result_step">Your time shows at once. An official run is sent to SAI with its sensor record, checked, and approved by an official.</string>
+    <string name="field_waiting_to_send">Saved on this phone — it will be sent to SAI when you have signal</string>
+    <string name="field_pace_value">%1$s per km</string>
+
+    <!-- Redesign: entry flow, sign-up steps and the tab bar -->
+    <string name="bib_label">Chest number</string>
+    <string name="splash_tagline">Fitness tests on your phone, checked by SAI</string>
+    <string name="welcome_tag">Checked by SAI officials</string>
+    <string name="welcome_title">Your trials, on your phone</string>
+    <string name="welcome_body">Record official fitness tests wherever you are. Your phone gives a score at once; SAI checks it and confirms the result.</string>
+    <string name="welcome_create">Create account</string>
+    <string name="welcome_sign_in">I already have an account</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="signin_title">Welcome back</string>
+    <string name="create_phone_title">Your mobile number</string>
+    <string name="create_phone_body">We will send a code to confirm it is yours. You will use this number to sign in.</string>
+    <string name="login_code_title">Enter the code</string>
+    <string name="login_code_sent">We sent a code to %1$s</string>
+    <string name="register_about_title">About you</string>
+    <string name="register_place_title">Where you live</string>
+    <string name="register_place_body">Your state decides your regional leaderboard and which SAI team checks your tests.</string>
+    <string name="register_body_title">Height and weight</string>
+    <string name="register_body_body">Your height is needed to measure your vertical jump. Weight is optional.</string>
+    <string name="register_consent_body">Read what you are agreeing to. If you are under 18, a parent or guardian must agree.</string>
+    <string name="action_continue">Continue</string>
+    <string name="ready_title">You\'re all set</string>
+    <string name="ready_body">This is your chest number. SAI officials see the same number next to your results.</string>
+    <string name="ready_action">Go to home</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_tests">Tests</string>
+    <string name="nav_ranks">Ranks</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Redesign: home and tests -->
+    <string name="home_greeting">Hi, %1$s</string>
+    <string name="home_greeting_anon">Hello</string>
+    <string name="home_activity_title">Your activity</string>
+    <string name="home_tests_tried">Tests tried</string>
+    <string name="home_tests_tried_value">Practised: %1$d/%2$d</string>
+    <string name="home_uploads_title">Uploads</string>
+    <string name="home_uploads_all_sent">Everything sent</string>
+    <string name="home_view_all">View all</string>
+    <string name="tests_title">Tests</string>
+    <string name="tests_camera_title">Camera tests</string>
+
+    <!-- Redesign: test instructions -->
+    <string name="instructions_stat_camera">Camera</string>
+    <string name="instructions_stat_side_on">Side-on</string>
+    <string name="instructions_stat_facing">Facing</string>
+    <string name="instructions_stat_distance">2–3 m</string>
+    <string name="instructions_stat_distance_label">Distance</string>
+    <string name="instructions_stat_signal">Hand signal</string>
+    <string name="instructions_stat_signal_label">To start</string>
+
+    <!-- Redesign: results -->
+    <string name="result_complete_title">Test complete!</string>
+    <string name="result_complete_practice">Well done. Here is how it went.</string>
+    <string name="result_complete_official">Well done. Your test goes to SAI to be checked.</string>
+    <string name="result_not_scored_title">Not scored this time</string>
+    <string name="result_not_scored_body">The reason is below, with what to change. Then try again.</string>
+
+    <!-- Redesign: leaderboard podium -->
+    <string name="leaderboard_place_1">1st</string>
+    <string name="leaderboard_place_2">2nd</string>
+    <string name="leaderboard_place_3">3rd</string>
+
+    <!-- Redesign: profile -->
+    <string name="profile_age_value">Age %1$d</string>
+    <string name="profile_stat_height">Height</string>
+    <string name="profile_stat_state">State</string>
 </resources>
