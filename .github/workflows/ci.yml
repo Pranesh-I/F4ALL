@@ -34,6 +34,12 @@ jobs:
           cache: pip
           cache-dependency-path: backend/requirements.txt
 
+      # MediaPipe's pose extractor loads libEGL/libGLESv2 even on CPU.
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libegl1 libgles2 libgl1
+
       - name: Install dependencies
         working-directory: backend
         run: |
